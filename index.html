@@ -1,0 +1,4358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鸿杉机械 — 中山市鸿杉机械制造有限公司</title>
+    <meta name="keywords"
+        content="鸿杉机械, 注塑机, 立式注塑机, 圆盘立式注塑机, 中山市注塑机, 塑料成型机械, Hongshan Machinery, Injection Molding Machine, Vertical Injection Molding Machine, Rotary Table Injection Molding Machine">
+    <meta name="description" content="中山市鸿杉机械制造有限公司，专注于高精度机械制造，提供优质的立式注塑机及自动化解决方案。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="logo.webp">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hongshan-machinery.pages.dev/">
+    <meta property="og:title" content="鸿杉机械 — 专业立式注塑机制造商">
+    <meta property="og:description" content="专注于高精度机械制造，提供优质的立式注塑机及自动化解决方案。">
+    <meta property="og:image" content="fenxiang.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hongshan-machinery.pages.dev/">
+    <meta property="twitter:title" content="鸿杉机械 — 专业立式注塑机制造商">
+    <meta property="twitter:description" content="专注于高精度机械制造，提供优质的立式注塑机及自动化解决方案。">
+    <meta property="twitter:image" content="fenxiang.webp">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* ═══════════════════════════════════════
+   ROOT & RESET
+   ═══════════════════════════════════════ */
+        :root {
+            --blue-900: #0a2847;
+            --blue-800: #0d3361;
+            --blue-700: #104a8a;
+            --blue-600: #1565c0;
+            --blue-500: #1e88e5;
+            --blue-100: #e3f2fd;
+            --blue-50: #f0f7ff;
+            --orange-600: #e65100;
+            --orange-500: #f4511e;
+            --orange-400: #ff7043;
+            --orange-300: #ff8a65;
+            --orange-100: #fff3e0;
+            --green-700: #2e7d32;
+            --green-600: #388e3c;
+            --green-500: #43a047;
+            --green-100: #e8f5e9;
+            --white: #ffffff;
+            --grey-50: #fafafa;
+            --grey-100: #f5f5f5;
+            --grey-200: #eeeeee;
+            --grey-300: #e0e0e0;
+            --grey-600: #757575;
+            --grey-700: #616161;
+            --grey-800: #424242;
+            --grey-900: #212121;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+            width: 100%;
+            position: relative;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--white);
+            color: var(--grey-900);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            height: 72px;
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(10, 40, 71, 0.1);
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            transition: box-shadow 0.3s, top 0.3s;
+        }
+
+        /* ─── TOPBAR STYLES ─── */
+        .topbar {
+            height: 42px;
+            background: linear-gradient(108deg, var(--blue-900) 66%, var(--orange-500) 66.2%);
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 110;
+            display: flex;
+            align-items: center;
+            transition: transform 0.4s ease, opacity 0.4s ease;
+        }
+
+        .topbar.hidden {
+            transform: translateY(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .topbar-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .topbar-social {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 13px;
+        }
+
+        .topbar-social a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s, transform 0.2s;
+            font-size: 14px;
+        }
+
+        .topbar-social a:hover {
+            color: var(--white);
+            transform: translateY(-1px);
+        }
+
+        .topbar-right-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .topbar-right-info i {
+            color: var(--white);
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        /* ─── LANGUAGE SWITCHER ─── */
+        .lang-switcher {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            padding: 4px 8px;
+            border-radius: 20px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.05);
+            margin-left: 15px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .lang-switcher:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .lang-switcher i.fa-globe {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s;
+        }
+
+        .lang-switcher.active i.fa-globe {
+            transform: rotate(20deg);
+            color: var(--orange-400);
+        }
+
+        .lang-options {
+            display: flex;
+            align-items: center;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            white-space: nowrap;
+        }
+
+        .lang-switcher.active .lang-options {
+            max-width: 150px;
+            opacity: 1;
+            margin-left: 10px;
+        }
+
+        .lang-btn {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            transition: all 0.3s;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 2px 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-btn:hover {
+            color: var(--white);
+        }
+
+        .lang-btn.active {
+            transform: translateY(2px);
+        }
+
+        @media (max-width: 991px) {
+            .lang-switcher {
+                margin-left: 0;
+                padding-left: 0;
+                border-left: none;
+            }
+        }
+
+        nav {
+            top: 0;
+            transform: translateY(42px);
+            transition: transform 0.4s ease, box-shadow 0.3s;
+        }
+
+        nav.top-zero {
+            transform: translateY(0);
+        }
+
+        @media (max-width: 991px) {
+            .topbar {
+                display: none;
+            }
+
+            nav {
+                top: 0 !important;
+                transform: none !important;
+            }
+        }
+
+        .nav-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo-block {
+            width: 38px;
+            height: 38px;
+            background: var(--blue-900);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-logo-block::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--orange-500);
+        }
+
+        .nav-logo-block span {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: -1px;
+        }
+
+        .nav-logo-text {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--blue-900);
+            letter-spacing: 1px;
+        }
+
+        .nav-logo-sub {
+            font-size: 10px;
+            color: var(--grey-600);
+            letter-spacing: 0.5px;
+            display: block;
+            margin-top: -2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            display: block;
+            padding: 8px 16px;
+            text-decoration: none;
+            color: var(--grey-800);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            transition: background 0.25s, color 0.25s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            background: var(--blue-50);
+            color: var(--blue-700);
+        }
+
+        .nav-links a.active {
+            background: var(--blue-900);
+            color: var(--white);
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 24px;
+            background: var(--orange-500);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.25s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .nav-cta:hover {
+            background: var(--orange-600);
+            transform: translateY(-1px);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        .nav-toggle span {
+            width: 22px;
+            height: 2px;
+            background: var(--blue-900);
+            border-radius: 1px;
+            transition: 0.3s;
+        }
+
+        /* ═══════════════════════════════════════
+   HERO — full-bleed industrial
+   ═══════════════════════════════════════ */
+        .hero {
+            min-height: 100vh;
+            background: var(--blue-900);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+
+        /* Removed diagonal stripe accent for full image background */
+
+        /* Orange power bar — top */
+        .hero-top-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--orange-500) 0%, var(--orange-400) 50%, var(--orange-500) 100%);
+            z-index: 2;
+        }
+
+        /* Hero Background Slider Overlay */
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(to bottom,
+                    rgba(10, 40, 71, 0.4) 0%,
+                    rgba(10, 40, 71, 0.05) 50%,
+                    rgba(10, 40, 71, 0.6) 100%);
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero-overlay {
+                display: none;
+            }
+        }
+
+        /* Hero Nav Buttons */
+        .hero-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 12;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-nav-btn:hover {
+            background: var(--orange-500);
+            border-color: var(--orange-500);
+            transform: translateY(-50%) scale(1.1);
+            box-shadow: 0 0 20px rgba(230, 81, 0, 0.4);
+        }
+
+        .hero-nav-btn.prev {
+            left: 30px;
+        }
+
+        .hero-nav-btn.next {
+            right: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-nav-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 14px;
+            }
+
+            .hero-nav-btn.prev {
+                left: 15px;
+            }
+
+            .hero-nav-btn.next {
+                right: 15px;
+            }
+        }
+
+        .hero-slider-wrap {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .hero-slider {
+            display: flex;
+            height: 100%;
+            transition: transform 1.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+        }
+
+        .hero-slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        /* Reverting Stats container to floating style over full background */
+        .hero-stats-float {
+            position: absolute;
+            top: 140px;
+            right: 100px;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: flex-end;
+        }
+
+        .hero-stat-bubble {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 18px 28px;
+            text-align: right;
+            backdrop-filter: blur(6px);
+            animation: floatBubble 6s ease-in-out infinite;
+            width: auto;
+            max-width: none;
+        }
+
+        .hero-stat-bubble:nth-child(2) {
+            animation-delay: -2s;
+        }
+
+        .hero-stat-bubble:nth-child(3) {
+            animation-delay: -4s;
+        }
+
+        @keyframes floatBubble {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        .hero-stat-bubble-num {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--orange-400);
+            line-height: 1;
+        }
+
+        .hero-stat-bubble-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.55);
+            margin-top: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Main content */
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 40px 100px;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(244, 81, 30, 0.18);
+            border: 1px solid rgba(244, 81, 30, 0.35);
+            border-radius: 20px;
+            padding: 6px 16px 6px 8px;
+            margin-bottom: 28px;
+            opacity: 0;
+            animation: fadeUp 0.7s 0.2s forwards;
+        }
+
+        .hero-eyebrow-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--orange-400);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.5;
+                transform: scale(1.3);
+            }
+        }
+
+        .hero-eyebrow span {
+            font-size: 12px;
+            color: var(--orange-300);
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .hero-title {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(62px, 11vw, 140px);
+            font-weight: 800;
+            line-height: 0.9;
+            color: var(--white);
+            letter-spacing: -2px;
+            opacity: 0;
+            animation: fadeUp 0.8s 0.35s forwards;
+        }
+
+        .hero-title .accent {
+            color: var(--orange-400);
+        }
+
+        .hero-title .sub {
+            display: block;
+            font-size: clamp(26px, 4vw, 42px);
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 4px;
+            margin-top: 12px;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .hero-desc {
+            max-width: 540px;
+            margin-top: 28px;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.55);
+            line-height: 1.8;
+            font-weight: 300;
+            opacity: 0;
+            animation: fadeUp 0.8s 0.5s forwards;
+        }
+
+        .hero-actions {
+            margin-top: 40px;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeUp 0.8s 0.65s forwards;
+        }
+
+        .btn-hero-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 36px;
+            background: var(--orange-500);
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .btn-hero-primary:hover {
+            background: var(--orange-600);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(230, 81, 0, 0.4);
+        }
+
+        .btn-hero-primary .arrow {
+            font-size: 18px;
+            transition: transform 0.3s;
+        }
+
+        .btn-hero-primary:hover .arrow {
+            transform: translateX(4px);
+        }
+
+        .btn-hero-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 32px;
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: border-color 0.25s, color 0.25s, background 0.25s;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .btn-hero-outline:hover {
+            border-color: var(--white);
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        /* Bottom ticker strip */
+        .hero-ticker {
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 2;
+            height: 48px;
+            background: var(--orange-500);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .ticker-track {
+            display: flex;
+            gap: 0;
+            animation: tickerScroll 30s linear infinite;
+            white-space: nowrap;
+        }
+
+        .ticker-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            padding: 0 40px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--white);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .ticker-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes tickerScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(28px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ═══════════════════════════════════════
+   CAPABILITY STRIP — 3 pillars
+   ═══════════════════════════════════════ */
+        .cap-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            background: var(--blue-900);
+        }
+
+        .cap-item {
+            padding: 56px 40px;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            transition: background 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cap-item:last-child {
+            border-right: none;
+        }
+
+        .cap-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .cap-item::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--orange-500);
+            transition: width 0.4s;
+        }
+
+        .cap-item:hover::before {
+            width: 100%;
+        }
+
+        .cap-icon {
+            width: 52px;
+            height: 52px;
+            min-width: 52px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .cap-text h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 6px;
+        }
+
+        .cap-text p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   SECTION COMMONS
+   ═══════════════════════════════════════ */
+        .section {
+            padding: 120px 40px;
+
+        }
+
+        .section-inner {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--blue-100);
+            color: var(--blue-700);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 3px;
+            margin-bottom: 20px;
+        }
+
+        .tag.orange {
+            background: var(--orange-100);
+            color: var(--orange-600);
+        }
+
+        .tag.green {
+            background: var(--green-100);
+            color: var(--green-700);
+        }
+
+        .section-title {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(36px, 5vw, 58px);
+            font-weight: 700;
+            color: var(--blue-900);
+            line-height: 1.05;
+            letter-spacing: -0.5px;
+        }
+
+        .section-title .orange {
+            color: var(--orange-500);
+        }
+
+        .section-desc {
+            font-size: 15px;
+            color: var(--grey-600);
+            line-height: 1.8;
+            max-width: 560px;
+            margin-top: 18px;
+        }
+
+        /* Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════════════════════════════════════
+   ABOUT
+   ═══════════════════════════════════════ */
+        .about {
+            background: var(--white);
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+            align-items: center;
+        }
+
+        /* Left: visual block */
+        .about-visual {
+            position: relative;
+        }
+
+        .about-visual-main {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: linear-gradient(145deg, var(--blue-800), var(--blue-900));
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .about-visual-main::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                repeating-linear-gradient(45deg,
+                    transparent, transparent 38px,
+                    rgba(255, 255, 255, 0.02) 38px, rgba(255, 255, 255, 0.02) 40px);
+        }
+
+        .about-visual-center {
+            position: relative;
+            z-index: 1;
+            width: 140px;
+            height: 140px;
+            border: 3px solid rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-visual-center-inner {
+            width: 100px;
+            height: 100px;
+            border: 2px solid rgba(244, 81, 30, 0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+        }
+
+        /* Vibrant Experience Badge */
+        .about-badge {
+            position: absolute;
+            bottom: -25px;
+            right: -25px;
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #ff8a00, #ff4e00);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow:
+                0 15px 35px rgba(255, 78, 0, 0.3),
+                0 5px 15px rgba(0, 0, 0, 0.1);
+            z-index: 20;
+            overflow: hidden;
+            border: 4px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .about-badge:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        /* Glossy Shine Effect */
+        .about-badge::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.2) 45%,
+                    rgba(255, 255, 255, 0.4) 50%,
+                    rgba(255, 255, 255, 0.2) 55%,
+                    transparent);
+            transform: rotate(-45deg);
+            animation: badgeShine 4s infinite;
+        }
+
+        @keyframes badgeShine {
+            0% {
+                transform: translate(-30%, -30%) rotate(-45deg);
+            }
+
+            20%,
+            100% {
+                transform: translate(30%, 30%) rotate(-45deg);
+            }
+        }
+
+        .about-badge-num {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 56px;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-badge-text {
+            font-size: 13px;
+            color: var(--white);
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: -2px;
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.1);
+            padding: 2px 10px;
+            border-radius: 20px;
+        }
+
+        /* Blue accent bar top-left */
+        .about-accent-bar {
+            position: absolute;
+            top: -12px;
+            left: 40px;
+            width: 80px;
+            height: 5px;
+            background: var(--blue-600);
+            border-radius: 0 0 3px 3px;
+        }
+
+        /* Right: text */
+        .about-text .section-title {
+            margin-bottom: 24px;
+        }
+
+        /* Company Profile Minimalist Styling */
+        .brief-info {
+            background: linear-gradient(to right, rgba(244, 81, 30, 0.03), transparent);
+            border-left: 3px solid var(--orange-500);
+            padding: 18px 24px;
+            margin: 24px 0 32px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .brief-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 0;
+        }
+
+        .brief-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 15px;
+        }
+
+        .brief-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--orange-600);
+            background: rgba(244, 81, 30, 0.1);
+            padding: 4px 10px;
+            border-radius: 4px;
+            min-width: 80px;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .brief-value {
+            color: var(--blue-900);
+            font-weight: 500;
+            flex: 1;
+            line-height: 1.5;
+        }
+
+        .about-text p {
+            font-size: 15px;
+            color: var(--grey-600);
+            line-height: 1.9;
+            margin-bottom: 14px;
+        }
+
+        .about-features {
+            margin-top: 32px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .about-feat {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            padding: 16px;
+            border-radius: 6px;
+            border: 1px solid var(--grey-200);
+            transition: all 0.3s ease;
+        }
+
+        .about-feat:hover {
+            border-color: var(--blue-500);
+            background: var(--blue-50);
+            transform: translateY(-2px);
+        }
+
+        .about-visual-main video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .about-visual-main .video-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent, rgba(10, 40, 71, 0.4));
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .about-feat-icon {
+            width: 34px;
+            height: 34px;
+            min-width: 34px;
+            background: var(--green-100);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+
+        .about-feat span {
+            font-size: 13px;
+            color: var(--grey-800);
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        /* ═══════════════════════════════════════
+   PRODUCTS
+   ═══════════════════════════════════════ */
+        .products {
+            background: var(--grey-50);
+        }
+
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 64px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .products-header-right a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--blue-600);
+            text-decoration: none;
+            transition: gap 0.3s;
+        }
+
+        .products-header-right a:hover {
+            gap: 12px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid var(--grey-200);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 48px rgba(10, 40, 71, 0.12);
+            border-color: var(--blue-300);
+        }
+
+        .product-card-top {
+            height: 180px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Each card gets its own color via inline style override — done via classes */
+        .product-card-top.blue {
+            background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+        }
+
+        .product-card-top.orange {
+            background: linear-gradient(135deg, var(--orange-600), var(--orange-400));
+        }
+
+        .product-card-top.green {
+            background: linear-gradient(135deg, var(--green-700), var(--green-500));
+        }
+
+        .product-card-top::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: repeating-linear-gradient(-45deg, transparent, transparent 18px,
+                    rgba(255, 255, 255, 0.03) 18px, rgba(255, 255, 255, 0.03) 20px);
+        }
+
+        .product-card-icon {
+            position: relative;
+            z-index: 1;
+            font-size: 56px;
+            opacity: 0.85;
+            transition: transform 0.4s, opacity 0.4s;
+        }
+
+        .product-card:hover .product-card-icon {
+            transform: scale(1.08);
+            opacity: 1;
+        }
+
+        /* Number badge on card */
+        .product-card-num {
+            position: absolute;
+            top: 16px;
+            right: 18px;
+            z-index: 1;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 1px;
+        }
+
+        .product-card-body {
+            padding: 28px 24px 24px;
+        }
+
+        .product-card-cat {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .product-card-top.blue+.product-card-body .product-card-cat {
+            color: var(--blue-600);
+        }
+
+        .product-card-top.orange+.product-card-body .product-card-cat {
+            color: var(--orange-600);
+        }
+
+        .product-card-top.green+.product-card-body .product-card-cat {
+            color: var(--green-600);
+        }
+
+        .product-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 8px;
+        }
+
+        .product-card p {
+            font-size: 13px;
+            color: var(--grey-600);
+            line-height: 1.7;
+        }
+
+        .product-card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 16px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: gap 0.3s;
+        }
+
+        .product-card-top.blue+.product-card-body .product-card-link {
+            color: var(--blue-600);
+        }
+
+        .product-card-top.orange+.product-card-body .product-card-link {
+            color: var(--orange-600);
+        }
+
+        .product-card-top.green+.product-card-body .product-card-link {
+            color: var(--green-600);
+        }
+
+        .product-card-link:hover {
+            gap: 10px;
+        }
+
+        /* ═══════════════════════════════════════
+   ADVANTAGES — horizontal numbered rows
+   ═══════════════════════════════════════ */
+        .advantages {
+            background: var(--blue-900);
+            color: var(--white);
+        }
+
+        .advantages-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+            align-items: start;
+        }
+
+        .advantages-left .section-title {
+            color: var(--white);
+        }
+
+        .advantages-left .section-title .orange {
+            color: var(--orange-400);
+        }
+
+        .advantages-left .section-desc {
+            color: rgba(255, 255, 255, 0.5);
+            max-width: 100%;
+        }
+
+        /* Big background number watermark */
+        .advantages-left {
+            position: relative;
+        }
+
+        .advantages-watermark {
+            position: absolute;
+            top: -30px;
+            left: -20px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 260px;
+            font-weight: 800;
+            color: rgba(255, 255, 255, 0.03);
+            line-height: 1;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+        }
+
+        .advantages-list {
+            list-style: none;
+        }
+
+        .adv-item {
+            display: grid;
+            grid-template-columns: 72px 1fr;
+            gap: 24px;
+            align-items: start;
+            padding: 32px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            transition: border-color 0.3s;
+            position: relative;
+        }
+
+        .adv-item:first-child {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .adv-item:hover {
+            border-bottom-color: var(--orange-500);
+        }
+
+        .adv-item:hover .adv-num {
+            color: var(--orange-400);
+        }
+
+        .adv-num {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.15);
+            line-height: 1;
+            transition: color 0.3s;
+        }
+
+        .adv-content h4 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 6px;
+        }
+
+        .adv-content p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.7;
+        }
+
+        /* ═══════════════════════════════════════
+   PROCESS — horizontal stepper
+   ═══════════════════════════════════════ */
+        .process {
+            background: var(--white);
+        }
+
+        .process-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .process-header .section-title {
+            justify-self: center;
+        }
+
+        .process-header .section-desc {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            position: relative;
+        }
+
+        /* Connector line */
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 44px;
+            left: calc(12.5% + 22px);
+            right: calc(12.5% + 22px);
+            height: 3px;
+            background: linear-gradient(90deg, var(--blue-600), var(--orange-500), var(--green-600), var(--blue-600));
+            border-radius: 2px;
+            z-index: 0;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            padding: 0 16px;
+        }
+
+        .process-step-circle {
+            width: 88px;
+            height: 88px;
+            margin: 0 auto 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .process-step-circle.blue {
+            background: var(--blue-700);
+            box-shadow: 0 6px 20px rgba(21, 101, 192, 0.35);
+        }
+
+        .process-step-circle.orange {
+            background: var(--orange-500);
+            box-shadow: 0 6px 20px rgba(244, 81, 30, 0.35);
+        }
+
+        .process-step-circle.green {
+            background: var(--green-600);
+            box-shadow: 0 6px 20px rgba(56, 142, 60, 0.35);
+        }
+
+        .process-step-circle.blue2 {
+            background: var(--blue-600);
+            box-shadow: 0 6px 20px rgba(21, 101, 192, 0.35);
+        }
+
+        /* Outer ring */
+        .process-step-circle::before {
+            content: '';
+            position: absolute;
+            inset: -5px;
+            border-radius: 50%;
+            border: 2px solid currentColor;
+            opacity: 0.2;
+        }
+
+        .process-step h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 8px;
+        }
+
+        .process-step p {
+            font-size: 13px;
+            color: var(--grey-600);
+            line-height: 1.6;
+            max-width: 180px;
+            margin: 0 auto;
+        }
+
+        /* ═══════════════════════════════════════
+   CERTIFICATIONS
+   ═══════════════════════════════════════ */
+        .certs {
+            background: var(--grey-50);
+        }
+
+        .certs-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .certs-header .section-desc {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .certs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: var(--white);
+            border: 1px solid var(--grey-200);
+            border-radius: 8px;
+            padding: 36px 24px 28px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cert-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+        }
+
+        .cert-card.blue::before {
+            background: var(--blue-600);
+        }
+
+        .cert-card.orange::before {
+            background: var(--orange-500);
+        }
+
+        .cert-card.green::before {
+            background: var(--green-600);
+        }
+
+        .cert-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 36px rgba(10, 40, 71, 0.1);
+            border-color: var(--grey-300);
+        }
+
+        .cert-icon-wrap {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+
+        .cert-card.blue .cert-icon-wrap {
+            background: var(--blue-100);
+        }
+
+        .cert-card.orange .cert-icon-wrap {
+            background: var(--orange-100);
+        }
+
+        .cert-card.green .cert-icon-wrap {
+            background: var(--green-100);
+        }
+
+        .cert-card h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 8px;
+        }
+
+        .cert-card p {
+            font-size: 13px;
+            color: var(--grey-600);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   CONTACT
+   ═══════════════════════════════════════ */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 100px;
+        }
+
+        .contact-left .section-title {
+            margin-bottom: 20px;
+        }
+
+        .contact-left>p {
+            font-size: 15px;
+            color: var(--grey-600);
+            line-height: 1.8;
+            margin-bottom: 36px;
+        }
+
+        .contact-info-list {
+            list-style: none;
+        }
+
+        .contact-info-item {
+            display: flex;
+            gap: 18px;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--grey-200);
+        }
+
+        .contact-info-item:first-child {
+            border-top: 1px solid var(--grey-200);
+        }
+
+        .contact-info-icon {
+            width: 44px;
+            height: 44px;
+            min-width: 44px;
+            background: var(--blue-100);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .contact-info-text strong {
+            font-size: 14px;
+            color: var(--blue-900);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .contact-info-text span {
+            font-size: 13px;
+            color: var(--grey-600);
+        }
+
+        /* Form */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--blue-900);
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            padding: 13px 16px;
+            border: 2px solid var(--grey-200);
+            border-radius: 6px;
+            font-size: 14px;
+            color: var(--grey-900);
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--grey-50);
+            transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--blue-500);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.12);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .form-group select {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .form-group select option {
+            background: var(--white);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--grey-600);
+            opacity: 0.6;
+        }
+
+        .form-bottom {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-submit {
+            padding: 14px 40px;
+            background: var(--blue-700);
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+            transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-submit:hover {
+            background: var(--blue-800);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(10, 40, 71, 0.25);
+        }
+
+        .form-hint {
+            font-size: 12px;
+            color: var(--grey-600);
+        }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 48px 24px;
+            border-radius: 8px;
+            background: var(--green-100);
+            border: 1px solid rgba(56, 142, 60, 0.2);
+        }
+
+        .form-success.show {
+            display: block;
+        }
+
+        .form-success-icon {
+            font-size: 44px;
+            margin-bottom: 14px;
+        }
+
+        .form-success h4 {
+            font-size: 18px;
+            color: var(--green-700);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .form-success p {
+            font-size: 14px;
+            color: var(--green-700);
+            opacity: 0.8;
+        }
+
+        /* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+        footer {
+            background: var(--blue-900);
+            color: rgba(255, 255, 255, 0.6);
+            padding: 80px 40px 36px;
+        }
+
+        .footer-grid {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1fr 1fr;
+            gap: 48px;
+        }
+
+        .footer-brand .nav-logo {
+            margin-bottom: 20px;
+        }
+
+        .footer-brand .nav-logo-text {
+            color: var(--white);
+        }
+
+        .footer-brand .nav-logo-sub {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .footer-brand p {
+            font-size: 13px;
+            line-height: 1.8;
+            max-width: 300px;
+            color: rgba(255, 255, 255, 0.45);
+        }
+
+        .footer-col h5 {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--orange-500);
+            display: inline-block;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col a {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.45);
+            text-decoration: none;
+            transition: color 0.25s, padding-left 0.25s;
+            display: inline-block;
+        }
+
+        .footer-col a:hover {
+            color: var(--orange-400);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            max-width: 1320px;
+            margin: 48px auto 0;
+            padding-top: 28px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .footer-bottom p {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* ═══════════════════════════════════════
+   MOBILE NAV OVERLAY
+   ═══════════════════════════════════════ */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: var(--blue-900);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.35s;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .mobile-menu a {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 26px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.25s;
+        }
+
+        .mobile-menu a:hover {
+            color: var(--orange-400);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 20px;
+            right: 28px;
+            font-size: 28px;
+            color: var(--orange-400);
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-family: inherit;
+        }
+
+        /* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+        @media (max-width: 1024px) {
+            .about-layout {
+                grid-template-columns: 1fr;
+                gap: 56px;
+            }
+
+            .about-visual {
+                max-width: 420px;
+            }
+
+            .advantages-layout {
+                grid-template-columns: 1fr;
+                gap: 56px;
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 56px;
+            }
+
+            .hero {
+                min-height: 65vh;
+                justify-content: center;
+                padding-top: 60px;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-stats-float {
+                position: relative;
+                top: 0;
+                right: 0;
+                padding: 0;
+                gap: 10px;
+                flex-direction: row;
+                justify-content: center;
+                margin: 15px 0;
+                width: auto;
+            }
+
+            .hero-stat-bubble {
+                padding: 10px 15px;
+                backdrop-filter: blur(4px);
+            }
+
+            .hero-stat-bubble-num {
+                font-size: 24px;
+            }
+
+            .hero-stat-bubble-label {
+                font-size: 9px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                min-height: auto;
+                height: auto;
+                justify-content: flex-start;
+                padding-top: 60px;
+
+                /* Pushed image down slightly for better balance */
+                display: flex;
+                flex-direction: column;
+                background: var(--blue-900);
+                overflow: visible;
+            }
+
+            .hero-slider-wrap {
+                position: relative;
+                height: 25vh;
+                /* Fixed height for image area */
+                min-height: 0px;
+                width: 100%;
+                z-index: 1;
+                overflow: hidden;
+            }
+
+            .hero-slider img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                background: #061626;
+            }
+
+            .hero-stats-float {
+                position: relative;
+                top: 0;
+                right: 0;
+                padding: 20px 10px 10px;
+                gap: 8px;
+                flex-direction: row;
+                justify-content: center;
+                margin: 0;
+                width: 100%;
+                z-index: 2;
+                background: var(--blue-900);
+            }
+
+            .hero-stat-bubble {
+                padding: 6px 10px;
+                backdrop-filter: none;
+                background: rgba(255, 255, 255, 0.05);
+                border: 1px solid rgba(255, 255, 255, 0.08);
+                flex: 1;
+                min-width: 0;
+                text-align: center;
+                animation: none;
+                border-radius: 8px;
+            }
+
+            .hero-stat-bubble-num {
+                font-size: 18px;
+            }
+
+            .hero-stat-bubble-label {
+                font-size: 8px;
+                white-space: nowrap;
+            }
+
+            .hero-content {
+                position: relative;
+                padding: 10px 20px 40px;
+                text-align: center;
+                background: var(--blue-900);
+                z-index: 2;
+            }
+
+            .hero-actions {
+                justify-content: center;
+                gap: 12px;
+                margin-top: 0;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                padding-bottom: 10px;
+            }
+
+            .hero-actions .btn-hero-primary,
+            .hero-actions .btn-hero-outline {
+                padding: 12px 24px;
+                font-size: 12px;
+                flex: 1;
+                min-width: 140px;
+                max-width: 200px;
+                border-radius: 30px;
+                text-align: center;
+            }
+
+            /* Keep nav buttons on top of image area */
+            .hero-nav-btn {
+                width: 34px;
+                height: 34px;
+                font-size: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            .hero-nav-btn.prev {
+                left: 8px;
+            }
+
+            .hero-nav-btn.next {
+                right: 8px;
+            }
+
+            .section {
+                padding: 60px 20px;
+            }
+
+            .nav-links,
+            .nav-cta {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            nav {
+                padding: 0 24px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cap-strip {
+                grid-template-columns: 1fr;
+            }
+
+            .cap-item {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            }
+
+            .cap-item:last-child {
+                border-bottom: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-bottom {
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .certs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .products-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           NEW PRODUCT CARD STYLES (Ported)
+           ═══════════════════════════════════════ */
+        :root {
+            --primary: #FF5E14;
+            --dark: #1A2A36;
+        }
+
+        .service-item {
+            position: relative;
+            height: 450px;
+            padding: 0;
+            background: transparent;
+
+            transition: all 0.5s ease;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 8px;
+            /* Optional: Match index style */
+        }
+
+        /* 1. Icon */
+        .service-icon {
+            width: 130px;
+            height: 130px;
+            margin-top: 0px;
+            padding: 15px;
+            background: #ffffff;
+            transition: all 0.5s ease;
+            z-index: 20;
+            position: relative;
+            box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+        }
+
+        .service-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* 2. Content */
+        .service-content {
+            z-index: 15;
+            transition: all 0.5s ease;
+            text-align: center;
+            position: relative;
+            padding: 0 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-content h4 {
+            font-weight: 700;
+            color: var(--dark);
+            transition: all 0.5s ease;
+            margin-bottom: 10px;
+            position: relative;
+            padding: 15px 0;
+            transform: translateY(0);
+            opacity: 1;
+            /* Enable height transition */
+            max-height: 100px;
+            overflow: hidden;
+            font-size: 20px;
+            /* Adjust font size */
+        }
+
+        /* Lines */
+        .service-content h4::before,
+        .service-content h4::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20%;
+            height: 1px;
+            background: #e5e5e5;
+        }
+
+        .service-content h4::before {
+            top: 0;
+        }
+
+        .service-content h4::after {
+            bottom: 0;
+        }
+
+        .service-description {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            color: #FFFFFF;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-top: 0;
+            transform: translateY(50px);
+        }
+
+        /* 3. Button */
+        .btn-read-more {
+            color: var(--primary);
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            z-index: 20;
+            transition: all 0.5s ease;
+            padding: 10px 30px;
+            background: #FFFFFF;
+            display: inline-block;
+            margin-bottom: 30px;
+            position: relative;
+            box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+        }
+
+        /* 4. Background Overlay */
+        .service-overlay-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 1;
+            z-index: 1;
+            clip-path: polygon(0 26.5%, 100% 11.5%, 100% 87.5%, 0% 87.5%);
+            background: transparent;
+            filter: drop-shadow(0 0 15px rgba(0, 0, 0, 0.2));
+        }
+
+        .service-overlay-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+        }
+
+        .service-overlay-bg::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(6, 69, 116, 0.85);
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+        }
+
+        /* White Cover */
+        .service-item::before {
+            content: "";
+            position: absolute;
+            top: 50px;
+            bottom: 58px;
+            left: 0;
+            width: 100%;
+            background: #FFFFFF;
+            z-index: 0;
+            transition: all 0.5s ease;
+            opacity: 1;
+        }
+
+        /* --- Hover State --- */
+        .service-item:hover {
+            box-shadow: none;
+        }
+
+        .service-item:hover .service-overlay-bg img,
+        .service-item:hover .service-overlay-bg::after {
+            transform: translateY(0);
+        }
+
+        .service-item:hover .service-icon {
+            background: #ffffff;
+            transform: none !important;
+            margin: 0 auto 20px;
+            margin-top: 0px;
+        }
+
+        .service-item:hover h4 {
+            transform: translateY(-100px);
+            opacity: 0;
+            max-height: 0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-item:hover .service-description {
+            max-height: 200px;
+            opacity: 1;
+            margin-top: 0;
+            padding: 0 20px;
+            transform: translateY(0);
+        }
+
+        .service-item:hover .btn-read-more {
+            background: #FFFFFF;
+            color: var(--dark);
+            transform: none !important;
+            margin-bottom: 30px;
+        }
+
+        /* ─── VIDEO MODAL ─── */
+        .video-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 40, 71, 0.95);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .video-modal.show {
+            display: flex;
+            opacity: 1;
+        }
+
+        .video-modal-content {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            aspect-ratio: 16/9;
+            background: #000;
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transform: translateY(20px);
+            transition: transform 0.4s ease;
+        }
+
+        .video-modal.show .video-modal-content {
+            transform: translateY(0);
+        }
+
+        .video-modal-content video {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .video-modal-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 32px;
+            cursor: pointer;
+            padding: 10px;
+            line-height: 1;
+            transition: color 0.3s;
+        }
+
+        .video-modal-close:hover {
+            color: var(--orange-400);
+        }
+
+        /* Play Button Overlay */
+        .play-button-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(10, 40, 71, 0.2);
+            transition: background 0.3s;
+            cursor: pointer;
+            z-index: 5;
+        }
+
+        .play-button-overlay:hover {
+            background: rgba(10, 40, 71, 0.4);
+        }
+
+        .play-circle {
+            width: 80px;
+            height: 80px;
+            background: var(--orange-500);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 0 0 rgba(244, 81, 30, 0.4);
+            animation: playPulse 2s infinite;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .play-button-overlay:hover .play-circle {
+            transform: scale(1.1);
+            background: var(--orange-600);
+        }
+
+        .play-circle svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--white);
+            margin-left: 5px;
+        }
+
+        @keyframes playPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(244, 81, 30, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 20px rgba(244, 81, 30, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(244, 81, 30, 0);
+            }
+        }
+
+        .about-visual-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .about-visual-main:hover img {
+            transform: scale(1.05);
+        }
+
+        /* ─── BACK TO TOP ─── */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 48px;
+            height: 48px;
+            background: var(--orange-500);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(244, 81, 30, 0.3);
+            z-index: 100;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+            pointer-events: none;
+            border: none;
+            outline: none;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: all;
+        }
+
+        .back-to-top:hover {
+            background: var(--orange-600);
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(244, 81, 30, 0.4);
+        }
+
+        .cases {
+            background: #0A2847;
+            /* Deep Blue */
+            color: #FFFFFF;
+            padding: 80px 0;
+            /* Reduced padding */
+        }
+
+        .cases .section-title,
+        .cases .section-desc {
+            color: #FFFFFF;
+        }
+
+        /* ─── PRODUCT CASES GALLERY ─── */
+        .cases-wrapper {
+            position: relative;
+            padding: 0;
+            margin-top: 25px;
+            /* Reduced from 40px */
+            width: 100%;
+        }
+
+        .cases-scroll {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 20px 0;
+            /* Increased vertical padding to make wrapper taller */
+            scrollbar-width: none;
+            /* Firefox */
+            -ms-overflow-style: none;
+            /* IE/Edge */
+            scroll-snap-type: x mandatory;
+        }
+
+        .cases-scroll::-webkit-scrollbar {
+            display: none;
+            /* Chrome/Safari */
+        }
+
+        .case-card {
+            flex: 0 0 calc(20% - 8px);
+            /* Showing 5 images per row */
+            min-width: 200px;
+            /* Reduced from 300px */
+            aspect-ratio: 4/3;
+            /* Made images taller (back to 4/3) */
+            /* Slightly wider/shorter ratio */
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            scroll-snap-align: start;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .case-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .case-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .case-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .scroll-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: #fff;
+            border: none;
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--orange-500);
+            font-size: 20px;
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .cases-wrapper:hover .scroll-btn {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-btn:hover {
+            background: var(--orange-500);
+            color: #fff;
+            box-shadow: 0 6px 20px rgba(244, 81, 30, 0.3);
+        }
+
+        .scroll-btn.prev {
+            left: 20px;
+        }
+
+        .scroll-btn.next {
+            right: 20px;
+        }
+
+        @media (max-width: 991px) {
+            .case-card {
+                flex: 0 0 calc(50% - 12px);
+            }
+        }
+
+        /* ═══ SUPPORT & FAQ ═══ */
+        .support {
+            background: var(--grey-50);
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid var(--orange-500);
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            color: var(--blue-900);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .service-card p {
+            font-size: 15px;
+            color: var(--grey-600);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .service-points {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .service-point {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: var(--blue-800);
+            font-weight: 500;
+        }
+
+        .service-point i {
+            color: var(--orange-500);
+            font-size: 12px;
+        }
+
+        /* FAQ Styling */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .faq-item {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--grey-200);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--orange-400);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-question {
+            padding: 18px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            color: var(--blue-900);
+            user-select: none;
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+            color: var(--orange-500);
+            font-size: 14px;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: var(--grey-50);
+        }
+
+        .faq-answer-inner {
+            padding: 20px 25px;
+            color: var(--grey-700);
+            font-size: 14px;
+            line-height: 1.7;
+            border-top: 1px solid var(--grey-100);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        @media (max-width: 991px) {
+            .support-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ─── MAIN HEADER ─── -->
+    <header class="header-main" id="mainHeader">
+        <!-- ─── TOPBAR ─── -->
+        <div class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-social" id="topbarSocial">
+                    <span data-i18n="topbar.followUs">Follow Us:</span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="topbar-right-info">
+                    <div class="topbar-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span data-i18n="topbar.callUs">Call Us: </span>
+                        <span id="topbarPhoneDisplay" data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</span>
+                    </div>
+                    <div class="lang-switcher" onclick="event.stopPropagation(); this.classList.toggle('active')">
+                        <i class="fas fa-globe"></i>
+                        <div class="lang-options">
+                            <button class="lang-btn active" onclick="switchLanguage('zh')">ZH</button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" onclick="switchLanguage('en')">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── NAV ─── -->
+        <nav>
+            <div class="nav-inner">
+                <a href="#" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="nav.navlogotext">中⼭市鸿杉机械製造有限公司</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#about" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="#cases" data-i18n="nav.cases">成功案例</a></li>
+                    <li><a href="#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="#process" data-i18n="nav.process">合作流程</a></li>
+                    <li><a href="#contact" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+                <a href="#contact" class="nav-cta" data-i18n="nav.cta">咨询报价 →</a>
+                <div class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ─── MOBILE MENU ─── -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+        <a href="#about" onclick="toggleMenu()" data-i18n="nav.about">关于我们</a>
+        <a href="#products" onclick="toggleMenu()" data-i18n="nav.products">产品中心</a>
+        <a href="#cases" onclick="toggleMenu()" data-i18n="nav.cases">成功案例</a>
+        <a href="#advantages" onclick="toggleMenu()" data-i18n="nav.advantages">核心优势</a>
+        <a href="#process" onclick="toggleMenu()" data-i18n="nav.process">合作流程</a>
+        <a href="#contact" onclick="toggleMenu()" data-i18n="nav.contact">联系我们</a>
+    </div>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero">
+        <div class="hero-slider-wrap">
+            <div class="hero-slider" id="heroSlider">
+                <!-- Images injected by JS -->
+            </div>
+            <!-- Navigation Controls moved inside slider wrap -->
+            <button class="hero-nav-btn prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-nav-btn next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-top-bar"></div>
+
+        <!-- Floating stats -->
+        <div class="hero-stats-float">
+            <div class="hero-stat-bubble">
+                <div class="hero-stat-bubble-num" data-founding-year="2017">10+</div>
+                <div class="hero-stat-bubble-label" data-i18n="home.expLabel1">专业经验年限</div>
+            </div>
+            <div class="hero-stat-bubble">
+                <div class="hero-stat-bubble-num">500+</div>
+                <div class="hero-stat-bubble-label" data-i18n="home.expLabel2">合作客户</div>
+            </div>
+            <div class="hero-stat-bubble">
+                <div class="hero-stat-bubble-num">100%</div>
+                <div class="hero-stat-bubble-label" data-i18n="home.expLabel3">客户满意度</div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <!--
+            <div class="hero-eyebrow">
+                <div class="hero-eyebrow-dot"></div>
+                <span data-i18n="detail.location">中山市 · 精密机械制造 · 广东省</span>
+            </div>
+            <h1 class="hero-title" data-i18n="home.heroTitle">
+                鸿杉<span class="accent">机械</span>
+                <span class="sub">专业制造 · 品质为本</span>
+            </h1>
+            <p class="hero-desc" data-i18n="home.heroDesc">
+                致力于提供高精度、高可靠性的机械制造解决方案，以先进工艺和严格品控，
+                为国内外各行业客户服务。
+            </p>
+            -->
+            <div class="hero-actions">
+                <a href="#products" class="btn-hero-primary" data-i18n="home.viewProducts">浏览产品 <span
+                        class="arrow">→</span></a>
+                <a href="#contact" class="btn-hero-outline" data-i18n="home.contactConsult">联系咨询</a>
+            </div>
+        </div>
+
+        <!-- Ticker -->
+        <div class="hero-ticker">
+            <div class="ticker-track">
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker1">精密机械零件加工</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker2">机械传动装置制造</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker3">非标准设备定制</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker4">铸件与锻件生产</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker5">精密焊接加工服务</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span data-i18n="home.heroBadge">ISO 9001
+                        认证企业</span></span>
+                <!-- duplicate for loop -->
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker1">精密机械零件加工</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker2">机械传动装置制造</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker3">非标准设备定制</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker4">铸件与锻件生产</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span
+                        data-i18n="home.ticker5">精密焊接加工服务</span></span>
+                <span class="ticker-item"><span class="ticker-dot"></span><span data-i18n="home.heroBadge">ISO 9001
+                        认证企业</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CAPABILITY STRIP ═══ -->
+    <div class="cap-strip">
+        <div class="cap-item reveal">
+            <div class="cap-icon">⚙️</div>
+            <div class="cap-text">
+                <h3 data-i18n="home.cap1Title">先进制造工艺</h3>
+                <p data-i18n="home.cap1Desc">CNC数控加工、精密铸造等前端技术，确保精度与一致性。</p>
+            </div>
+        </div>
+        <div class="cap-item reveal">
+            <div class="cap-icon">🛡️</div>
+            <div class="cap-text">
+                <h3 data-i18n="home.cap2Title">严格质量管控</h3>
+                <p data-i18n="home.cap2Desc">全程质量追溯系统，多级检验确保每件产品合格交付。</p>
+            </div>
+        </div>
+        <div class="cap-item reveal">
+            <div class="cap-icon">🌏</div>
+            <div class="cap-text">
+                <h3 data-i18n="home.cap3Title">全球化服务</h3>
+                <p data-i18n="home.cap3Desc">产品出口覆盖多国，稳定的国际合作关系持续扩展。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section class="section about" id="about">
+        <div class="section-inner">
+            <div class="about-layout">
+                <div class="about-visual reveal">
+                    <div class="about-accent-bar"></div>
+                    <div class="about-visual-main" id="aboutVideoContainer">
+                        <div class="about-visual-center">
+                            <div class="about-visual-center-inner">⚙️</div>
+                        </div>
+                    </div>
+                    <div class="about-badge">
+                        <div class="about-badge-num" data-founding-year="2017">20+</div>
+                        <div class="about-badge-text">年经验</div>
+                    </div>
+                </div>
+                <div class="about-text reveal" id="aboutTextContent">
+                    <div class="tag" data-i18n="home.aboutTag">企业简介</div>
+                    <h2 class="section-title" data-i18n="home.aboutTitle">铸造卓越<br><span class="orange">引领行业新标准</span>
+                    </h2>
+                    <p style="margin-bottom: 20px;" data-i18n="home.aboutPara1">
+                        中山市鸿杉机械制造有限公司位于广东省中山市，是一家<strong>专注于注塑机、塑料加工机械行业</strong>，主要提供<strong>机械设备、立式注塑机产品</strong>的生产制造型企业。
+                    </p>
+
+                    <div style="margin-bottom: 30px; padding-left: 15px; border-left: 2px solid #ddd;">
+                        <p style="margin-bottom: 8px; font-size: 15px;"><strong style="color: #0A2847;"
+                                data-i18n="home.aboutMainProducts">主营产品：</strong>
+                            <span style="color: #555;" data-i18n="home.mainProducts">机械设备，立式注塑机</span>
+                        </p>
+                        <p style="margin-bottom: 0px; font-size: 15px;"><strong style="color: #0A2847;"
+                                data-i18n="home.aboutBizScope">业务范围：</strong>
+                            <span style="color: #555;" data-i18n="home.businessScope">注塑机；塑料加工机械</span>
+                        </p>
+                    </div>
+
+                    <p data-i18n="home.aboutPara2">我们以"专业、精准、可靠"为经营理念，不断投入研发和设备升级，为客户提供满足高标准要求的机械产品与定制化服务。</p>
+                    <div class="about-features" id="aboutFeaturesGrid">
+                        <div class="about-feat">
+                            <div class="about-feat-icon">✅</div>
+                            <span data-i18n="home.feat1">国际标准认证体系</span>
+                        </div>
+                        <div class="about-feat">
+                            <div class="about-feat-icon">✅</div>
+                            <span data-i18n="home.feat2">全程数字化生产管理</span>
+                        </div>
+                        <div class="about-feat">
+                            <div class="about-feat-icon">✅</div>
+                            <span data-i18n="home.feat3">专业研发团队支持</span>
+                        </div>
+                        <div class="about-feat">
+                            <div class="about-feat-icon">✅</div>
+                            <span data-i18n="home.feat4">灵活定制化服务方案</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PRODUCTS ═══ -->
+    <section class="section products" id="products">
+        <div class="section-inner">
+            <div class="products-header reveal">
+                <div>
+                    <div class="tag orange" data-i18n="products.pageTitle">产品中心</div>
+                    <h2 class="section-title"><span data-i18n="products.sectiontitle">覆盖多行业</span><br><span
+                            class="orange" data-i18n="products.sectionsubtitle">核心产品线</span></h2>
+                    <p class="section-desc" data-i18n="products.pageSub" style="max-width: 600px; margin-top: 15px;">
+                        全系列注塑机产品，满足不同行业和应用需求</p>
+                </div>
+                <div class="products-header-right">
+                    <a href="products.html" data-i18n="products.productsheaderright">查看全部产品 →</a>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- 产品将通过JavaScript从CSV文件动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ ADVANTAGES ═══ -->
+    <section class="section advantages" id="advantages">
+        <div class="section-inner">
+            <div class="advantages-layout">
+                <div class="advantages-left reveal">
+                    <div class="advantages-watermark">A</div>
+                    <div class="tag" style="background:rgba(30,136,229,0.15);color:rgba(255,255,255,0.7);"
+                        data-i18n="nav.advantages">核心优势</div>
+                    <h2 class="section-title" data-i18n="home.advantagesSub">为什么选择<br><span class="orange">鸿杉机械</span>
+                    </h2>
+                    <p class="section-desc" data-i18n="home.advantagesDesc">经过多年深耕机械制造领域，我们积累了深厚的行业经验和技术积淀，持续为客户创造价值。
+                    </p>
+                </div>
+                <div class="advantages-right reveal">
+                    <ul class="advantages-list">
+                        <li class="adv-item">
+                            <span class="adv-num">01</span>
+                            <div class="adv-content">
+                                <h4 data-i18n="home.adv1Title">设备先进 · 技术领先</h4>
+                                <p data-i18n="home.adv1Desc">拥有国内先进的数控加工设备和检测仪器，能够保证产品的高精度和稳定性。</p>
+                            </div>
+                        </li>
+                        <li class="adv-item">
+                            <span class="adv-num">02</span>
+                            <div class="adv-content">
+                                <h4 data-i18n="home.adv2Title">经验丰富 · 团队专业</h4>
+                                <p data-i18n="home.adv2Desc">核心技术团队均拥有多年行业经验，熟练掌握各种加工工艺与技术流程。</p>
+                            </div>
+                        </li>
+                        <li class="adv-item">
+                            <span class="adv-num">03</span>
+                            <div class="adv-content">
+                                <h4 data-i18n="home.adv3Title">品质严控 · 零缺陷目标</h4>
+                                <p data-i18n="home.adv3Desc">执行全程质量管理体系，实现从设计到交付每一环节的质量可追溯。</p>
+                            </div>
+                        </li>
+                        <li class="adv-item">
+                            <span class="adv-num">04</span>
+                            <div class="adv-content">
+                                <h4 data-i18n="home.adv4Title">灵活服务 · 快速响应</h4>
+                                <p data-i18n="home.adv4Desc">支持定制化设计需求，配备专属客户经理，确保快速精准响应客户诉求。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PROCESS ═══ -->
+    <section class="section process" id="process">
+        <div class="section-inner">
+            <div class="process-header reveal">
+                <div class="tag green" style="display:inline-flex;margin:0 auto 20px;" data-i18n="nav.process">合作流程
+                </div>
+                <h2 class="section-title" data-i18n="home.processSub">简洁高效的<span class="orange">合作体验</span></h2>
+                <p class="section-desc" data-i18n="home.processDesc">从需求到交付，全程透明高效，让您无后顾之忧。</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <div class="process-step-circle blue">01</div>
+                    <h4 data-i18n="home.step1Title">需求沟通</h4>
+                    <p data-i18n="home.step1Desc">客户提出需求，专业人员进行详细沟通与评估</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-step-circle orange">02</div>
+                    <h4 data-i18n="home.step2Title">方案设计</h4>
+                    <p data-i18n="home.step2Desc">出具专业设计方案和报价，提供三维图纸预审</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-step-circle green">03</div>
+                    <h4 data-i18n="home.step3Title">生产制造</h4>
+                    <p data-i18n="home.step3Desc">确认订单后进入生产，客户可实时跟进进度</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="process-step-circle blue2">04</div>
+                    <h4 data-i18n="home.step4Title">交付售后</h4>
+                    <p data-i18n="home.step4Desc">质检合格后安排发货交付，持续售后技术支持</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cases" id="cases">
+        <div class="section-inner">
+            <div class="process-header reveal">
+                <div class="tag green" style="display:inline-flex;margin:0 auto 20px;" data-i18n="nav.cases">成功案例</div>
+                <h2 class="section-title" data-i18n="home.casesSub">助力客户 · <span class="orange">共创价值</span></h2>
+                <p class="section-desc" data-i18n="home.casesDesc">鸿杉机械已为国内外数百名客户提供精密机械解决方案。</p>
+            </div>
+        </div>
+
+        <div class="cases-wrapper reveal">
+            <button class="scroll-btn prev" id="casesPrev"><i class="fas fa-chevron-left"></i></button>
+            <div class="cases-scroll" id="casesScroll">
+                <!-- Images will be loaded by JavaScript -->
+            </div>
+            <button class="scroll-btn next" id="casesNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- ═══ CERTIFICATIONS ═══ -->
+    <section class="section certs">
+        <div class="section-inner">
+            <div class="certs-header reveal">
+                <div class="tag green" style="display:inline-flex;margin:0 auto 20px;" data-i18n="home.certsTitle">资质认证
+                </div>
+                <h2 class="section-title" data-i18n="home.certsSub">国际标准认证 · <span class="orange">实力保障</span></h2>
+                <p class="section-desc" data-i18n="home.certsDesc">多项权威认证，是我们专业实力的最佳证明。</p>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card blue reveal">
+                    <div class="cert-icon-wrap">🏅</div>
+                    <h4 data-i18n="home.cert1Title">ISO 9001</h4>
+                    <p data-i18n="home.cert1Desc">质量管理体系国际认证，确保全程质量可控</p>
+                </div>
+                <div class="cert-card green reveal">
+                    <div class="cert-icon-wrap">🏆</div>
+                    <h4 data-i18n="home.cert2Title">ISO 14001</h4>
+                    <p data-i18n="home.cert2Desc">环境管理体系认证，绿色制造理念落实</p>
+                </div>
+                <div class="cert-card orange reveal">
+                    <div class="cert-icon-wrap">📋</div>
+                    <h4 data-i18n="home.cert3Title">CE认证</h4>
+                    <p data-i18n="home.cert3Desc">欧盟标准认证，产品适用于国际市场出口</p>
+                </div>
+                <div class="cert-card blue reveal">
+                    <div class="cert-icon-wrap">⭐</div>
+                    <h4 data-i18n="home.cert4Title">高新技术企业</h4>
+                    <p data-i18n="home.cert4Desc">国家高新技术企业认定，技术领先行业</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SUPPORT & FAQ ═══ -->
+    <section class="section support" id="support">
+        <div class="section-inner">
+            <div class="support-grid">
+                <!-- After-Sales Service -->
+                <div class="service-card reveal">
+                    <div class="tag orange" style="margin-bottom: 15px;" data-i18n="home.supportTag">售后服务</div>
+                    <h3><i class="fas fa-tools"></i> <span data-i18n="home.supportTitle">专业全方位保障</span></h3>
+                    <p data-i18n="home.supportDesc">
+                        我们公司拥有专业的售后团队，为客户提供全方位的售后服务。无论是设备安装调试、培训操作人员，还是设备维护保养，我们都能及时响应客户需求，确保设备正常运行。</p>
+                    <div class="service-points">
+                        <div class="service-point"><i class="fas fa-check-circle"></i> <span
+                                data-i18n="home.supportPoint1">24h 快速响应</span></div>
+                        <div class="service-point"><i class="fas fa-check-circle"></i> <span
+                                data-i18n="home.supportPoint2">专业安装调试</span></div>
+                        <div class="service-point"><i class="fas fa-check-circle"></i> <span
+                                data-i18n="home.supportPoint3">定期维护保养</span></div>
+                        <div class="service-point"><i class="fas fa-check-circle"></i> <span
+                                data-i18n="home.supportPoint4">深度技术培训</span></div>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="faq-section reveal">
+                    <div class="tag blue" style="margin-bottom: 20px;" data-i18n="home.faqTag">常见问题</div>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span data-i18n="home.faq1Q">多段注射立式注塑机的注射过程是否稳定？</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner" data-i18n="home.faq1A">
+                                    是的，我们的设备采用分段控制技术，注射过程分段进行，确保成型均匀，稳定性高。
+                                </div>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span data-i18n="home.faq2Q">均匀成型注射机适用于哪些行业？</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner" data-i18n="home.faq2A">
+                                    适用于汽车、家电、日用品等行业，能够满足各种复杂产品的生产需求。
+                                </div>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span data-i18n="home.faq3Q">售后服务是否及时？</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner" data-i18n="home.faq3A">
+                                    是的，我们拥有专业的售后团队，能够及时响应客户需求，解决各种售后问题，确保生产不间断。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section class="section contact" id="contact">
+        <div class="section-inner">
+            <div class="contact-layout">
+                <div class="contact-left reveal">
+                    <div class="tag" data-i18n="home.contactTitle">联系我们</div>
+                    <h2 class="section-title" data-i18n="home.contactSub">期待与您<br><span class="orange">开展合作</span></h2>
+                    <p data-i18n="home.contactDesc">无论您有什么产品需求或技术咨询，我们的专业团队都会为您提供快速准确的回复。</p>
+                    <ul class="contact-info-list">
+                        <li class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div class="contact-info-text">
+                                <strong data-i18n="detail.addrLabel">地址</strong><span id="contactAddress"
+                                    data-i18n="detail.address">广东省中山市 · 鸿杉机械制造基地</span>
+                            </div>
+                        </li>
+                        <li class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div class="contact-info-text">
+                                <strong data-i18n="detail.phoneLabel">电话</strong><span id="contactPhone"
+                                    data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</span>
+                            </div>
+                        </li>
+                        <li class="contact-info-item">
+                            <div class="contact-info-icon">✉️</div>
+                            <div class="contact-info-text">
+                                <strong data-i18n="detail.emailLabel">邮箱</strong><span><a
+                                        href="mailto:contact@hongshan.com" id="contactEmail"
+                                        data-i18n="detail.contact.email">contact@hongshan.com</a></span>
+                            </div>
+                        </li>
+                        <li class="contact-info-item">
+                            <div class="contact-info-icon">🕐</div>
+                            <div class="contact-info-text">
+                                <strong data-i18n="detail.hoursLabel">工作时间</strong><span id="contactHours"
+                                    data-i18n="detail.working_hours">周一至周五 · 08:00 — 18:00</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-right reveal">
+                    <div class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group"><label data-i18n="home.formLabelName">姓名 *</label><input type="text"
+                                    placeholder="请输入您的姓名" data-i18n="home.formLabelName" id="fName"></div>
+                            <div class="form-group"><label data-i18n="home.formLabelCompany">公司</label><input
+                                    type="text" placeholder="公司名称" data-i18n="home.formLabelCompany"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label data-i18n="home.formLabelPhone">电话 *</label><input type="tel"
+                                    placeholder="联系电话" id="fPhone" data-i18n="home.formLabelPhone">
+                            </div>
+                            <div class="form-group"><label data-i18n="home.formLabelEmail">邮箱</label><input type="email"
+                                    placeholder="邮箱地址" data-i18n="home.formLabelEmail"></div>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="home.formLabelType">咨询类型</label>
+                            <select>
+                                <option value="" data-i18n="home.formTypePlaceholder">请选择咨询类型</option>
+                                <option data-i18n="home.formType1">产品咨询</option>
+                                <option data-i18n="home.formType2">报价申请</option>
+                                <option data-i18n="home.formType3">合作咨询</option>
+                                <option data-i18n="home.formType4">售后服务</option>
+                                <option data-i18n="home.formType5">其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="home.formLabelNeeds">详细需求</label>
+                            <textarea placeholder="请详述您的需求信息，我们将尽快为您回复…" data-i18n="home.formLabelNeeds"></textarea>
+                        </div>
+                        <div class="form-bottom">
+                            <button class="btn-submit" onclick="submitForm()" data-i18n="home.formSubmit">提交咨询
+                                →</button>
+                            <span class="form-hint" data-i18n="home.formHint">我们通常在24小时内回复</span>
+                        </div>
+                    </div>
+                    <div class="form-success" id="formSuccess">
+                        <div class="form-success-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#16A34A" stroke-width="2" />
+                                <path d="M8 12.5L10.5 15L16 9.5" stroke="#16A34A" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 data-i18n="home.formSuccessTitle">咨询提交成功！</h4>
+                        <p data-i18n="home.formSuccessDesc">感谢您的来信，我们将在24小时内回复您。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="footer.companyName">鸿杉机械</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <p data-i18n="footer.brandDesc">中山市鸿杉机械制造有限公司，专注于高精度机械制造，以专业工艺和严格品控为客户创造价值。</p>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.quickLinks">快速导航</h5>
+                <ul>
+                    <li><a href="#about" data-i18n="nav.about">企业简介</a></li>
+                    <li><a href="#products" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="#process" data-i18n="nav.process">合作流程</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.categories">产品类别</h5>
+                <ul id="footerProductList">
+                </ul>
+            </div>
+            <div class="footer-col" id="footerContact">
+                <h5 data-i18n="footer.contactInfo">联系信息</h5>
+                <ul>
+                    <li><a href="#" id="footerAddress" data-i18n="detail.address">广东省中山市</a></li>
+                    <li><a href="#" id="footerPhone">+86 0760-XXXX XXXX</a></li>
+                    <li><a href="#" id="footerEmail">contact@hongshan.com</a></li>
+                    <li><a href="#" id="footerHours" data-i18n="detail.working_hours">周一至周五 08:00-18:00</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.copyright">© <span id="current-year">2026</span> 中山市鸿杉机械制造有限公司。保留全部版权。</p>
+            <p>Zhongshan Hongshan Machinery Manufacturing Co., Ltd. — Zhongshan, Guangdong</p>
+        </div>
+    </footer>
+
+    <!-- Papa Parse for CSV parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+    <!-- ═══ JS ═══ -->
+    <script>
+        // ─── Multi-language Support ───
+        // Detect browser language on first visit, default to 'zh' if not English
+        function getDefaultLang() {
+            const browserLang = navigator.language || navigator.userLanguage;
+            return browserLang.startsWith('en') ? 'en' : 'zh';
+        }
+        let currentLang = localStorage.getItem('lang') || getDefaultLang();
+
+        async function loadLanguage(lang) {
+            try {
+                const response = await fetch(`jsons/${lang}.json`);
+                const translations = await response.json();
+                window.currentTranslations = translations; // Store globally for re-use
+                applyTranslations(translations);
+                updateLangSwitcherUI(lang);
+                currentLang = lang;
+                localStorage.setItem('lang', lang);
+
+                // Update dynamic sections if they exist
+                if (typeof loadAboutContent === 'function') loadAboutContent();
+                if (typeof loadContactContent === 'function') loadContactContent();
+                if (typeof loadProductsFromCSV === 'function') loadProductsFromCSV();
+
+                // Update HTML lang attribute
+                document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+                // Update Hero Stats Slider
+                initHeroSlider(lang);
+            } catch (error) {
+                console.error('Error loading language file:', error);
+            }
+        }
+
+        function applyTranslations(data, prefix = '') {
+            for (const key in data) {
+                const value = data[key];
+                const fullKey = prefix ? `${prefix}.${key}` : key;
+                if (typeof value === 'object' && !Array.isArray(value)) {
+                    applyTranslations(value, fullKey);
+                } else {
+                    const elements = document.querySelectorAll(`[data-i18n="${fullKey}"]`);
+                    elements.forEach(el => {
+                        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                            el.placeholder = value;
+                        } else if (el.tagName === 'SELECT') {
+                            // Support for select options if needed
+                        } else {
+                            // If it has FontAwesome icon or other nested spans, we might want to preserve them
+                            // But for simple texts, innerHTML is fine as we use HTML in some JSON values
+                            el.innerHTML = value;
+                        }
+                    });
+                }
+            }
+        }
+
+        function updateLangSwitcherUI(lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                const isMatch = btn.getAttribute('onclick').includes(`'${lang}'`);
+                btn.classList.toggle('active', isMatch);
+            });
+        }
+
+        function switchLanguage(lang) {
+            if (lang === currentLang) return;
+            loadLanguage(lang);
+            // 关闭切换器
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        }
+
+        // Global click listener to close lang switcher
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        });
+
+        // ─── Load Products from CSV ───
+        function loadProductsFromCSV() {
+            const isEnglish = currentLang === 'en';
+            const folder = isEnglish ? 'jiqichanpin/csv-en' : 'jiqichanpin/csv-zh';
+            const file = isEnglish ? 'list-en.csv' : 'list.csv';
+
+            Papa.parse(`${folder}/${file}?t=` + Date.now(), {
+                download: true,
+                header: true,
+                encoding: 'UTF-8',
+                skipEmptyLines: true,
+                complete: function (results) {
+                    const allProducts = results.data.filter(p => {
+                        const series = p['系列'] || p['Series'];
+                        return series && series.trim() !== '';
+                    });
+                    const productsForGrid = allProducts.slice(0, 6); // 只取前6个产品用于网格展示
+                    renderProducts(productsForGrid);
+                    renderFooterProducts(allProducts);
+
+                    // Trigger translation update for dynamic content
+                    if (window.currentTranslations) {
+                        applyTranslations(window.currentTranslations);
+                    }
+                },
+                error: function (error) {
+                    console.error('Error loading CSV:', error);
+                    // 如果CSV加载失败，显示错误信息
+                    document.getElementById('productsGrid').innerHTML =
+                        '<div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--grey-600);">产品数据加载中...</div>';
+                }
+            });
+        }
+
+        // ─── Render Products ───
+        function renderProducts(products) {
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = ''; // 清空现有内容
+
+            products.forEach((product, index) => {
+                // 跳过空行
+                const seriesKey = product['系列'] || product['Series'];
+                if (!seriesKey || seriesKey.trim() === '') return;
+
+                // 提取产品信息
+                const series = product['系列'] || product['Series'] || '';
+                const imageName = product['图片'] || product['Image'] || '';
+                const features = product['特点'] || product['Features'] || '';
+                const detailCsv = product['详情'] || product['Details'] || '';
+                const productId = product['No.'] || product['no'] || '';
+
+                // 获取特点的第一行作为简短描述
+                const shortDesc = features.split('\n').slice(0, 2).join(' ').substring(0, 100);
+
+                // Create product card
+                const serviceItem = document.createElement('div');
+                serviceItem.className = 'service-item reveal';
+
+                // Helper to create fallback element
+                const createFallbackImg = (src, alt, className) => {
+                    const img = document.createElement('img');
+                    img.alt = alt;
+                    img.loading = 'lazy';
+                    img.decoding = 'async';
+                    if (className) img.className = className;
+
+                    const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+                    // Strip existing extension to get base name
+                    const baseName = src.includes('.') ? src.substring(0, src.lastIndexOf('.')) : src;
+                    let extIndex = -1; // -1 means start with the original src
+
+                    img.onerror = function () {
+                        extIndex++;
+                        if (extIndex < extensions.length) {
+                            const nextExt = extensions[extIndex];
+                            // Avoid trying the same extension again if it was the original
+                            if (src.toLowerCase().endsWith('.' + nextExt)) {
+                                this.onerror(); // Skip this one
+                                return;
+                            }
+                            this.src = `jiqichanpin/img/${baseName}.${nextExt}`;
+                        } else {
+                            this.style.opacity = '0'; // Hide broken image
+                        }
+                    };
+
+                    img.src = `jiqichanpin/img/${src}`;
+                    return img;
+                };
+
+                const overlayBg = document.createElement('div');
+                overlayBg.className = 'service-overlay-bg';
+                overlayBg.appendChild(createFallbackImg(imageName, series));
+
+                const serviceIcon = document.createElement('div');
+                serviceIcon.className = 'service-icon';
+                serviceIcon.appendChild(createFallbackImg(imageName, series));
+
+                const serviceContent = document.createElement('div');
+                serviceContent.className = 'service-content text-center';
+                serviceContent.innerHTML = `
+                    <h4>${series}</h4>
+                    <div class="service-description">
+                        <p>${shortDesc}</p>
+                    </div>
+                `;
+
+                const readMoreBtn = document.createElement('a');
+                readMoreBtn.href = `product-detail.html?csv=${detailCsv}&series=${encodeURIComponent(series)}&no=${productId}`;
+                readMoreBtn.className = 'btn-read-more';
+                readMoreBtn.setAttribute('data-i18n', 'products.btnreadmore');
+                readMoreBtn.textContent = '了解更多';
+
+                serviceItem.appendChild(overlayBg);
+                serviceItem.appendChild(serviceIcon);
+                serviceItem.appendChild(serviceContent);
+                serviceItem.appendChild(readMoreBtn);
+
+                grid.appendChild(serviceItem);
+            });
+
+            // 重新观察新添加的reveal元素
+            document.querySelectorAll('.service-item.reveal').forEach(el => {
+                if (revealObserver) {
+                    revealObserver.observe(el);
+                }
+            });
+        }
+
+        // ─── Render Footer Product Categories ───
+        function renderFooterProducts(products) {
+            const footerList = document.getElementById('footerProductList');
+            if (!footerList) return;
+
+            footerList.innerHTML = '';
+
+            // Show up to 5 categories
+            const displayProducts = products.slice(0, 5);
+            displayProducts.forEach(product => {
+                const series = product['系列'] || product['Series'] || '';
+                const detailCsv = product['详情'] || product['Details'] || '';
+                const productId = product['No.'] || product['no'] || '';
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="product-detail.html?csv=${detailCsv}&series=${encodeURIComponent(series)}&no=${productId}">${series}</a>`;
+                footerList.appendChild(li);
+            });
+
+            // Add "View More" if there are more products
+            if (products.length > 5) {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="products.html" style="color: var(--orange-400); font-weight: 500;" data-i18n="footer.viewMore">查看更多系列 →</a>`;
+                footerList.appendChild(li);
+            }
+        }
+
+        // ─── Load About Content from JSON ───
+        async function loadAboutContent() {
+            try {
+                const fileName = currentLang === 'en' ? 'qiyejieshao_en.json' : 'qiyejieshao.json';
+                const response = await fetch(`jsons/${fileName}`);
+                const data = await response.json();
+
+                const aboutTextDiv = document.getElementById('aboutTextContent');
+                if (aboutTextDiv) {
+                    // Update Tag
+                    const tag = aboutTextDiv.querySelector('.tag');
+                    if (tag) tag.textContent = data.tag;
+
+                    // Update Title
+                    const title = aboutTextDiv.querySelector('.section-title');
+                    if (title) title.innerHTML = data.title;
+
+                    // Update Description & Brief Info
+                    const pElements = aboutTextDiv.querySelectorAll('p');
+                    pElements.forEach(p => p.remove());
+                    const existingBrief = aboutTextDiv.querySelector('.brief-info');
+                    if (existingBrief) existingBrief.remove();
+
+                    const featuresGrid = document.getElementById('aboutFeaturesGrid');
+
+                    if (data.description && data.description.length > 0) {
+                        // 1. Intro Paragraph
+                        const p1 = document.createElement('p');
+                        p1.innerHTML = data.description[0]; // Allow HTML in JSON if user adds it later
+                        p1.style.marginBottom = "20px";
+                        aboutTextDiv.insertBefore(p1, featuresGrid);
+
+                        // 2. Brief Info List (Main Products & Business Scope)
+                        if (data.mainProducts && data.businessScope) {
+                            const briefDiv = document.createElement('div');
+                            briefDiv.className = 'brief-info';
+                            briefDiv.style.marginTop = "0"; // Reset top margin since p1 handles spacing
+
+                            const mainProdLabel = currentLang === 'en' ? 'Main Products' : '主营产品';
+                            const bizScopeLabel = currentLang === 'en' ? 'Business Scope' : '业务范围';
+
+                            briefDiv.innerHTML = `
+                                <div class="brief-list" style="margin-top: 0">
+                                    <div class="brief-item">
+                                        <span class="brief-label">${mainProdLabel}</span>
+                                        <span class="brief-value">${data.mainProducts}</span>
+                                    </div>
+                                    <div class="brief-item">
+                                        <span class="brief-label">${bizScopeLabel}</span>
+                                        <span class="brief-value">${data.businessScope}</span>
+                                    </div>
+                                </div>
+                            `;
+                            aboutTextDiv.insertBefore(briefDiv, featuresGrid);
+                        }
+
+                        // 3. Remaining Paragraphs
+                        for (let i = 1; i < data.description.length; i++) {
+                            const p = document.createElement('p');
+                            p.innerHTML = data.description[i];
+                            aboutTextDiv.insertBefore(p, featuresGrid);
+                        }
+                    }
+
+                    // Update Features
+                    if (featuresGrid) {
+                        featuresGrid.innerHTML = '';
+                        data.features.forEach(feat => {
+                            const featDiv = document.createElement('div');
+                            featDiv.className = 'about-feat';
+                            featDiv.innerHTML = `
+                                <div class="about-feat-icon">✅</div>
+                                <span>${feat}</span>
+                            `;
+                            featuresGrid.appendChild(featDiv);
+                        });
+                    }
+                }
+
+                // Update Experience badge
+                const badgeNum = document.querySelector('.about-badge-num');
+                const badgeText = document.querySelector('.about-badge-text');
+                if (badgeNum) {
+                    badgeNum.textContent = data.experience.number;
+                    badgeNum.setAttribute('data-founding-year', data.experience.foundingYear);
+                }
+                if (badgeText) badgeText.textContent = data.experience.label;
+
+                // Update Video Section to Image + Play Button
+                const videoContainer = document.getElementById('aboutVideoContainer');
+                if (videoContainer && (data.video || data.poster)) {
+                    videoContainer.innerHTML = ''; // Clear container
+
+                    const posterPath = data.poster || 'shipinfengmian.jpg';
+                    const img = document.createElement('img');
+                    img.alt = 'Company Video Preview';
+                    img.loading = 'lazy';
+                    img.decoding = 'async';
+
+                    const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+                    const baseName = posterPath.includes('.') ? posterPath.substring(0, posterPath.lastIndexOf('.')) : posterPath;
+                    let extIndex = -1;
+
+                    img.onerror = function () {
+                        extIndex++;
+                        if (extIndex < extensions.length) {
+                            const nextExt = extensions[extIndex];
+                            // Avoid trying the same extension again if it was the original
+                            if (posterPath.toLowerCase().endsWith('.' + nextExt)) {
+                                this.onerror(); // Skip this one
+                                return;
+                            }
+                            this.src = `shipin/${baseName}.${nextExt}`;
+                        }
+                    };
+
+                    img.src = `shipin/${posterPath}`;
+                    videoContainer.appendChild(img);
+
+                    const playBtn = document.createElement('div');
+                    playBtn.className = 'play-button-overlay';
+                    playBtn.onclick = () => openVideoModal(`shipin/${data.video}`);
+                    playBtn.innerHTML = `
+                        <div class="play-circle">
+                            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                    `;
+                    videoContainer.appendChild(playBtn);
+                }
+
+                // Re-process experience years after update
+                updateDynamicStats();
+
+            } catch (error) {
+                console.error('Error loading about content:', error);
+            }
+        }
+
+        // ─── Load Contact Content from JSON ───
+        async function loadContactContent() {
+            try {
+                const response = await fetch('jsons/lianxi.json');
+                const data = await response.json();
+
+                // Update Topbar Phone
+                const topbarPhoneDisplay = document.getElementById('topbarPhoneDisplay');
+                if (topbarPhoneDisplay) topbarPhoneDisplay.textContent = data.phone;
+
+                // Update Topbar Socials
+                const topbarSocial = document.getElementById('topbarSocial');
+                if (topbarSocial) {
+                    const label = document.createElement('span');
+                    label.setAttribute('data-i18n', 'topbar.followUs');
+                    label.textContent = currentLang === 'en' ? 'Follow Us:' : '关注我们：';
+
+                    let socialHtml = '';
+                    const iconMap = {
+                        whatsapp: 'fab fa-whatsapp',
+                        facebook: 'fab fa-facebook-f',
+                        x: 'fab fa-twitter',
+                        youtube: 'fab fa-youtube',
+                        instagram: 'fab fa-instagram',
+                        tiktok: 'fab fa-tiktok',
+                        linkedin: 'fab fa-linkedin-in',
+                        line: 'fab fa-line',
+                        wechat: 'fab fa-weixin',
+                        qq: 'fab fa-qq',
+                        bilibili: 'fas fa-tv',
+                        weibo: 'fab fa-weibo',
+                        douyin: 'fas fa-video',
+                        xiaohongshu: 'fas fa-book',
+                        kuaishou: 'fas fa-play-circle',
+                        telegram: 'fab fa-telegram-plane',
+                        vk: 'fab fa-vk',
+                        threads: 'fas fa-at'
+                    };
+
+                    topbarSocial.innerHTML = '';
+                    topbarSocial.appendChild(label);
+
+                    for (const [key, url] of Object.entries(data.socials)) {
+                        if (url && iconMap[key]) {
+                            const iconLink = document.createElement('a');
+                            iconLink.href = url;
+                            iconLink.target = '_blank';
+                            iconLink.innerHTML = `<i class="${iconMap[key]}"></i>`;
+                            topbarSocial.appendChild(iconLink);
+                        }
+                    }
+                }
+
+                // Update Contact Section
+                const contactPhone = document.getElementById('contactPhone');
+                const contactEmail = document.getElementById('contactEmail');
+
+                if (contactPhone) contactPhone.textContent = data.phone;
+                if (contactEmail) {
+                    contactEmail.textContent = data.email;
+                    contactEmail.href = `mailto:${data.email}`;
+                }
+
+                // Update Footer
+                const footerPhone = document.getElementById('footerPhone');
+                const footerEmail = document.getElementById('footerEmail');
+
+                if (footerPhone) {
+                    footerPhone.textContent = data.phone;
+                    footerPhone.href = `tel:${data.phone.replace(/[^0-9+]/g, '')}`;
+                }
+                if (footerEmail) {
+                    footerEmail.textContent = data.email;
+                    footerEmail.href = `mailto:${data.email}`;
+                }
+
+            } catch (error) {
+                console.error('Error loading contact content:', error);
+            }
+        }
+
+        // ─── Load Product Cases ───
+        function loadProductCases() {
+            const scrollContainer = document.getElementById('casesScroll');
+            if (!scrollContainer) return;
+
+            // Common image extensions to try
+            const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+
+            // Load 24 images
+            for (let i = 1; i <= 24; i++) {
+                const card = document.createElement('div');
+                card.className = 'case-card';
+
+                const img = document.createElement('img');
+                img.alt = `Product Case ${i}`;
+                img.loading = 'lazy';
+                img.decoding = 'async';
+
+                // Fallback logic
+                let extIndex = 0;
+                img.onerror = function () {
+                    extIndex++;
+                    if (extIndex < extensions.length) {
+                        this.src = `chanpinanli/${i}.${extensions[extIndex]}`;
+                    } else {
+                        // All formats failed, hide or show placeholder
+                        this.style.display = 'none';
+                    }
+                };
+
+                // Start with the first extension
+                img.src = `chanpinanli/${i}.${extensions[extIndex]}`;
+
+                card.appendChild(img);
+                scrollContainer.appendChild(card);
+            }
+
+            // Clone items for seamless loop
+            const items = [...scrollContainer.children];
+            items.forEach(item => {
+                const clone = item.cloneNode(true);
+                scrollContainer.appendChild(clone);
+            });
+
+            let scrollPos = 0;
+            let isPaused = false;
+            const speed = 1; // Pixels per frame
+
+            function step() {
+                if (!isPaused) {
+                    scrollPos += speed;
+                    if (scrollPos >= scrollContainer.scrollWidth / 2) {
+                        scrollPos = 0;
+                    }
+                    scrollContainer.scrollLeft = scrollPos;
+                }
+                requestAnimationFrame(step);
+            }
+
+            // Controls
+            const prevBtn = document.getElementById('casesPrev');
+            const nextBtn = document.getElementById('casesNext');
+
+            if (prevBtn && nextBtn) {
+                prevBtn.onclick = () => {
+                    scrollPos -= 400;
+                    if (scrollPos < 0) scrollPos = (scrollContainer.scrollWidth / 2) + scrollPos;
+                    scrollContainer.scrollLeft = scrollPos;
+                };
+                nextBtn.onclick = () => {
+                    scrollPos += 400;
+                    if (scrollPos >= scrollContainer.scrollWidth / 2) scrollPos = 0;
+                    scrollContainer.scrollLeft = scrollPos;
+                };
+            }
+
+            scrollContainer.addEventListener('mouseenter', () => isPaused = true);
+            scrollContainer.addEventListener('mouseleave', () => isPaused = false);
+
+            // Disable native smooth scroll and snap for the marquee to prevent jitter
+            scrollContainer.style.scrollBehavior = 'auto';
+            scrollContainer.style.scrollSnapType = 'none';
+
+            requestAnimationFrame(step);
+        }
+
+        // 页面加载时加载产品、企业简介、联系信息和案例
+        document.addEventListener('DOMContentLoaded', function () {
+            loadLanguage(currentLang);
+            loadAboutContent();
+            loadContactContent();
+            loadProductCases(); // Load cases gallery
+            loadProductsFromCSV();
+            updateDynamicStats();
+        });
+
+        // ─── Update Dynamic Stats ───
+        function updateDynamicStats() {
+            const currentYear = new Date().getFullYear();
+
+            // 更新版权年份
+            const yearDisplay = document.getElementById('current-year');
+            if (yearDisplay) yearDisplay.textContent = currentYear;
+
+            // 更新专业经验年限 (根据2017年成立计算，少于10年默认为10年)
+            document.querySelectorAll('[data-founding-year]').forEach(el => {
+                const foundingYear = parseInt(el.getAttribute('data-founding-year'));
+                const actualYears = currentYear - foundingYear;
+                const displayYears = actualYears < 10 ? 10 : actualYears;
+                el.textContent = displayYears + '+';
+            });
+        }
+
+        // ─── Hero Background Slider ───
+        let heroSliderInterval;
+        let heroSliderIndex = 0;
+
+        async function initHeroSlider(lang) {
+            const slider = document.getElementById('heroSlider');
+            if (!slider) return;
+
+            // Clear previous state
+            clearInterval(heroSliderInterval);
+            heroSliderIndex = 0;
+            slider.style.transition = 'none';
+            slider.style.transform = 'none';
+            slider.innerHTML = '';
+
+            const folder = `heroimg/${lang}`;
+            const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+            const loadedImages = [];
+
+            // Probe for images 1, 2, 3... up to 20
+            for (let i = 1; i <= 20; i++) {
+                let foundForThisImg = false;
+
+                // Try each extension for the current number
+                for (const ext of extensions) {
+                    const testUrl = `${folder}/${i}.${ext}`;
+                    const exists = await new Promise(resolve => {
+                        const img = new Image();
+                        img.onload = () => resolve(true);
+                        img.onerror = () => resolve(false);
+                        img.src = testUrl;
+                    });
+
+                    if (exists) {
+                        loadedImages.push(testUrl);
+                        foundForThisImg = true;
+                        break; // Found a working format for this number, move to next number
+                    }
+                }
+
+                // If no format was found for this number, assume we've reached the end of the sequence
+                if (!foundForThisImg) break;
+            }
+
+            // Fallback to ch1 if no numbered images found
+            if (loadedImages.length === 0) {
+                const fallbackImg = 'ch1';
+                for (const ext of extensions) {
+                    const testUrl = `${folder}/${fallbackImg}.${ext}`;
+                    const exists = await new Promise(resolve => {
+                        const img = new Image();
+                        img.onload = () => resolve(true);
+                        img.onerror = () => resolve(false);
+                        img.src = testUrl;
+                    });
+                    if (exists) {
+                        loadedImages.push(testUrl);
+                        break;
+                    }
+                }
+            }
+
+            if (loadedImages.length === 0) return;
+
+            slider.innerHTML = loadedImages.map(src => `<img src="${src}" loading="lazy" decoding="async" alt="Background">`).join('');
+
+            // Re-enable transition after content is set
+            setTimeout(() => {
+                slider.style.transition = 'transform 1.2s cubic-bezier(0.645, 0.045, 0.355, 1)';
+            }, 50);
+
+            // If only one image, don't slide
+            if (loadedImages.length <= 1) {
+                document.getElementById('heroPrev').style.display = 'none';
+                document.getElementById('heroNext').style.display = 'none';
+                return;
+            } else {
+                document.getElementById('heroPrev').style.display = 'flex';
+                document.getElementById('heroNext').style.display = 'flex';
+            }
+
+            function goToSlide(index) {
+                heroSliderIndex = (index + loadedImages.length) % loadedImages.length;
+                slider.style.transform = `translateX(-${heroSliderIndex * 100}%)`;
+                resetheroSliderInterval(); // Reset timer on manual move
+            }
+
+            function nextSlide() { goToSlide(heroSliderIndex + 1); }
+            function prevSlide() { goToSlide(heroSliderIndex - 1); }
+
+            // Manual controls
+            document.getElementById('heroPrev').onclick = () => prevSlide();
+            document.getElementById('heroNext').onclick = () => nextSlide();
+
+            function resetheroSliderInterval() {
+                clearInterval(heroSliderInterval);
+                heroSliderInterval = setInterval(nextSlide, 5000);
+            }
+
+            resetheroSliderInterval();
+        }
+
+        // ─── Scroll Reveal (staggered per group) ───
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const parent = entry.target.closest('.products-grid, .certs-grid, .process-steps, .cap-strip');
+                if (parent) {
+                    const siblings = [...parent.querySelectorAll('.reveal')];
+                    siblings.forEach((el, i) => {
+                        setTimeout(() => el.classList.add('visible'), i * 100);
+                    });
+                    siblings.forEach(el => revealObserver.unobserve(el));
+                } else {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // ─── Mobile menu ───
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+
+        // ─── Form ───
+        async function submitForm() {
+            const nameInput = document.getElementById('fName');
+            const phoneInput = document.getElementById('fPhone');
+            const companyInput = document.querySelector('input[data-i18n="home.formLabelCompany"]');
+            const emailInput = document.querySelector('input[data-i18n="home.formLabelEmail"]');
+            const typeInput = document.querySelector('select');
+            const needsInput = document.querySelector('textarea');
+            const submitBtn = document.querySelector('.btn-submit');
+            const originalBtnText = submitBtn.innerHTML;
+
+            const name = nameInput.value.trim();
+            const phone = phoneInput.value.trim();
+            const company = companyInput ? companyInput.value.trim() : '';
+            const email = emailInput ? emailInput.value.trim() : '';
+            const type = typeInput ? typeInput.value : '';
+            const needs = needsInput ? needsInput.value.trim() : '';
+
+            // Validation
+            if (!name) {
+                nameInput.style.borderColor = 'var(--orange-500)';
+                nameInput.focus();
+                return;
+            } else {
+                nameInput.style.borderColor = '';
+            }
+
+            if (!phone) {
+                phoneInput.style.borderColor = 'var(--orange-500)';
+                phoneInput.focus();
+                return;
+            } else {
+                phoneInput.style.borderColor = '';
+            }
+
+            // Disable button
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+            try {
+                const response = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name,
+                        company,
+                        phone,
+                        email,
+                        type,
+                        needs
+                    })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    document.getElementById('contactForm').style.display = 'none';
+                    document.getElementById('formSuccess').classList.add('show');
+                } else {
+                    alert('Failed to send message: ' + (result.error || 'Unknown error'));
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnText;
+                }
+            } catch (error) {
+                console.error('Error submitting form:', error);
+                alert('An error occurred. Please try again later.');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+            }
+        }
+
+        // ─── Smooth scroll ───
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ─── Video Modal Control ───
+        const videoModal = document.createElement('div');
+        videoModal.className = 'video-modal';
+        videoModal.id = 'videoModal';
+        videoModal.innerHTML = `
+            <div class="video-modal-content">
+                <button class="video-modal-close" onclick="closeVideoModal()">✕</button>
+                <video id="modalVideo" controls>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        `;
+        document.body.appendChild(videoModal);
+
+        videoModal.addEventListener('click', (e) => {
+            if (e.target === videoModal) closeVideoModal();
+        });
+
+        function openVideoModal(videoSrc) {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('modalVideo');
+            video.src = videoSrc;
+            modal.style.display = 'flex';
+            setTimeout(() => modal.classList.add('show'), 10);
+            video.play();
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('modalVideo');
+            modal.classList.remove('show');
+            setTimeout(() => {
+                modal.style.display = 'none';
+                video.pause();
+                video.src = '';
+            }, 400);
+        }
+        // ─── Topbar Scroll Effect ───
+        let lastScrollY = window.scrollY;
+        const topbar = document.querySelector('.topbar');
+        const nav = document.querySelector('nav');
+
+        window.addEventListener('scroll', () => {
+            if (window.innerWidth > 991) {
+                if (window.scrollY > 20) {
+                    // Not at top - hide topbar
+                    topbar.classList.add('hidden');
+                    nav.classList.add('top-zero');
+                } else {
+                    // At the very top - show topbar
+                    topbar.classList.remove('hidden');
+                    nav.classList.remove('top-zero');
+                }
+            }
+            lastScrollY = window.scrollY;
+
+            // Back to top button visibility
+            const backToTop = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // ─── Dynamic Anchor Scroll with Header Offset ───
+        function getHeaderOffset() {
+            const topbar = document.querySelector('.topbar');
+            const nav = document.querySelector('nav');
+            const topbarHeight = topbar && !topbar.classList.contains('hidden') ? topbar.offsetHeight : 0;
+            const navHeight = nav ? nav.offsetHeight : 72;
+            return topbarHeight + navHeight + 20; // Extra 20px buffer
+        }
+
+        function scrollToAnchor(hash) {
+            const target = document.querySelector(hash);
+            if (target) {
+                const offset = getHeaderOffset();
+                const targetPosition = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+            }
+        }
+
+        // Handle anchor links on page
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const hash = link.getAttribute('href');
+                if (hash && hash !== '#') {
+                    e.preventDefault();
+                    scrollToAnchor(hash);
+                    history.pushState(null, null, hash);
+                }
+            });
+        });
+
+        // Handle anchor from URL on page load (e.g., from index.html#contact)
+        if (window.location.hash) {
+            setTimeout(() => scrollToAnchor(window.location.hash), 100);
+        }
+
+        // ─── FAQ Accordion ───
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const faqItem = item.parentElement;
+                faqItem.classList.toggle('active');
+            });
+        });
+    </script>
+
+    <!-- ─── BACK TO TOP BUTTON ─── -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+</body>
+
+</html>

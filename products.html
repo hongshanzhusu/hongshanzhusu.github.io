@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品中心 — 鸿杉机械</title>
+    <meta name="keywords" content="鸿杉机械, 注塑机, 产品中心, 立式注塑机, 塑料成型, Hongshan Machinery, Products">
+    <meta name="description" content="鸿杉机械产品中心，提供多种型号的高精度立式注塑机，满足不同行业的生产需求。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="fenxiang.webp">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hongshan-machinery.pages.dev/products.html">
+    <meta property="og:title" content="产品中心 — 鸿杉机械">
+    <meta property="og:description" content="提供多种型号的高精度立式注塑机，满足不同行业的生产需求。">
+    <meta property="og:image" content="fenxiang.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="产品中心 — 鸿杉机械">
+    <meta property="twitter:description" content="提供多种型号的高精度立式注塑机，满足不同行业的生产需求。">
+    <meta property="twitter:image" content="fenxiang.webp">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* ═══════════════════════════════════════
+   ROOT VARIABLES
+   ═══════════════════════════════════════ */
+        :root {
+            --blue-900: #0a2847;
+            --blue-800: #0d3361;
+            --blue-700: #104a8a;
+            --blue-600: #1565c0;
+            --blue-500: #1e88e5;
+            --blue-100: #e3f2fd;
+            --blue-50: #f0f7ff;
+            --orange-600: #e65100;
+            --orange-500: #f4511e;
+            --orange-400: #ff7043;
+            --orange-300: #ff8a65;
+            --orange-100: #fff3e0;
+            --green-700: #2e7d32;
+            --green-600: #388e3c;
+            --green-500: #43a047;
+            --green-100: #e8f5e9;
+            --white: #ffffff;
+            --grey-50: #fafafa;
+            --grey-100: #f5f5f5;
+            --grey-200: #eeeeee;
+            --grey-300: #e0e0e0;
+            --grey-600: #757575;
+            --grey-700: #616161;
+            --grey-800: #424242;
+            --grey-900: #212121;
+        }
+
+        /* ═══════════════════════════════════════
+   RESET & BASE
+   ═══════════════════════════════════════ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--white);
+            color: var(--grey-900);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            height: 72px;
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(10, 40, 71, 0.1);
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            transition: box-shadow 0.3s, top 0.3s;
+        }
+
+        /* ─── TOPBAR STYLES ─── */
+        .topbar {
+            height: 42px;
+            background: linear-gradient(108deg, var(--blue-900) 66%, var(--orange-500) 66.2%);
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 110;
+            display: flex;
+            align-items: center;
+            transition: transform 0.4s ease, opacity 0.4s ease;
+        }
+
+        .topbar.hidden {
+            transform: translateY(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .topbar-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .topbar-social {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 13px;
+        }
+
+        .topbar-social a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s, transform 0.2s;
+            font-size: 14px;
+        }
+
+        .topbar-social a:hover {
+            color: var(--white);
+            transform: translateY(-1px);
+        }
+
+        /* ─── LANGUAGE SWITCHER ─── */
+        .lang-switcher {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            padding: 4px 8px;
+            border-radius: 20px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.05);
+            margin-left: 15px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .lang-switcher:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .lang-switcher i.fa-globe {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s;
+        }
+
+        .lang-switcher.active i.fa-globe {
+            transform: rotate(20deg);
+            color: var(--orange-400);
+        }
+
+        .lang-options {
+            display: flex;
+            align-items: center;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            white-space: nowrap;
+        }
+
+        .lang-switcher.active .lang-options {
+            max-width: 150px;
+            opacity: 1;
+            margin-left: 10px;
+        }
+
+        .lang-btn {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            transition: all 0.3s;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 2px 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-btn:hover {
+            color: var(--white);
+        }
+
+        .lang-btn.active {
+            color: var(--orange-400);
+            pointer-events: none;
+        }
+
+        .lang-divider {
+            color: rgba(255, 255, 255, 0.2);
+            font-size: 10px;
+            margin: 0 2px;
+        }
+
+        .topbar-right-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .topbar-right-info i {
+            color: var(--white);
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        nav {
+            top: 0;
+            transform: translateY(42px);
+            transition: transform 0.4s ease, box-shadow 0.3s;
+        }
+
+        nav.top-zero {
+            transform: translateY(0);
+        }
+
+        @media (max-width: 991px) {
+            .topbar {
+                display: none;
+            }
+
+            nav {
+                top: 0 !important;
+                transform: none !important;
+            }
+        }
+
+        .nav-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo-block {
+            width: 38px;
+            height: 38px;
+            background: var(--blue-900);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-logo-block::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--orange-500);
+        }
+
+        .nav-logo-block span {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .nav-logo-text {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--blue-900);
+            letter-spacing: 1px;
+        }
+
+        .footer-brand .nav-logo-text {
+            color: var(--white);
+        }
+
+
+
+        .nav-logo-sub {
+            font-size: 10px;
+            color: var(--grey-600);
+            letter-spacing: 0.5px;
+            display: block;
+            margin-top: -2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            display: block;
+            padding: 8px 16px;
+            text-decoration: none;
+            color: var(--grey-800);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            transition: background 0.25s, color 0.25s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            background: var(--blue-50);
+            color: var(--blue-700);
+        }
+
+        .nav-links a.active {
+            background: var(--blue-900);
+            color: var(--white);
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 24px;
+            background: var(--orange-500);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.25s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .nav-cta:hover {
+            background: var(--orange-600);
+            transform: translateY(-1px);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        .nav-toggle span {
+            width: 22px;
+            height: 2px;
+            background: var(--blue-900);
+            border-radius: 1px;
+            transition: 0.3s;
+        }
+
+        /* ─── MOBILE MENU ─── */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: var(--blue-900);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.35s;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            pointer-events: all;
+            transform: none;
+        }
+
+        .mobile-menu a {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 26px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.25s;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .mobile-menu a:hover {
+            color: var(--orange-400);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 20px;
+            right: 28px;
+            font-size: 28px;
+            color: var(--orange-400);
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-family: inherit;
+        }
+
+        /* ═══════════════════════════════════════
+   PAGE HEADER
+   ═══════════════════════════════════════ */
+        .page-header {
+            background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+            padding: 120px 40px 60px;
+            margin-top: 72px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--orange-500) 0%, var(--green-600) 50%, var(--blue-500) 100%);
+        }
+
+        .page-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(255, 255, 255, 0.03) 79px, rgba(255, 255, 255, 0.03) 80px),
+                repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(255, 255, 255, 0.03) 79px, rgba(255, 255, 255, 0.03) 80px);
+            pointer-events: none;
+        }
+
+        .page-header-content {
+            max-width: 1320px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 56px;
+            font-weight: 900;
+            color: var(--white);
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+        }
+
+        .page-header p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ═══════════════════════════════════════
+   PRODUCTS SECTION
+   ═══════════════════════════════════════ */
+        .products-section {
+            padding: 80px 40px;
+            background: var(--grey-50);
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        /* Product Grid - 仿照参考网站的样式 */
+        .row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-item {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .product-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: var(--white);
+            transition: transform 0.5s ease;
+        }
+
+        .product-item:hover .product-img img {
+            transform: scale(1.1);
+        }
+
+        /* 如果图片加载失败，显示占位符 */
+        .product-img::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .product-img img[src=""],
+        .product-img img:not([src]) {
+            opacity: 0;
+        }
+
+        .product-img img[src=""]:before,
+        .product-img img:not([src]):before {
+            opacity: 1;
+        }
+
+        .product-content {
+            padding: 24px;
+        }
+
+        .product-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 12px;
+            font-family: 'Barlow Condensed', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .product-features {
+            font-size: 14px;
+            color: var(--grey-700);
+            line-height: 1.8;
+            margin-bottom: 16px;
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: pre-wrap;
+        }
+
+        .product-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--orange-500);
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: gap 0.3s ease;
+        }
+
+        .product-item:hover .product-link {
+            gap: 12px;
+        }
+
+        .product-link::after {
+            content: '→';
+            font-size: 18px;
+        }
+
+        /* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+        footer {
+            background: var(--blue-900);
+            color: rgba(255, 255, 255, 0.9);
+            padding: 80px 40px 0;
+            position: relative;
+        }
+
+        .footer-grid {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.8;
+        }
+
+        .footer-col h5 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h5::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--orange-500);
+        }
+
+        .footer-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-col ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s, padding-left 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--orange-400);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            max-width: 1320px;
+            margin: 0 auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 30px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+        @media (max-width: 768px) {
+            nav {
+                padding: 0 24px;
+            }
+
+            .nav-cta,
+            .nav-links {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            /* Products section mobile styles */
+            .products-section {
+                padding: 60px 20px;
+            }
+
+            .container {
+                padding: 0 10px;
+            }
+
+            .section-header {
+                margin-bottom: 30px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .row {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+                margin-top: 30px;
+            }
+
+            .product-img {
+                height: 200px;
+            }
+
+            .product-content {
+                padding: 16px;
+            }
+
+            .product-title {
+                font-size: 16px;
+            }
+
+            .product-features {
+                font-size: 13px;
+            }
+
+            .page-header {
+                padding: 100px 20px 60px;
+            }
+
+            .page-header h1 {
+                font-size: 36px;
+            }
+
+            .page-header p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            /* Smaller phone - single column products */
+            .row {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .products-section {
+                padding: 40px 16px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .product-img {
+                height: 180px;
+            }
+
+            .product-content {
+                padding: 14px;
+            }
+
+            .product-title {
+                font-size: 15px;
+                margin-bottom: 6px;
+            }
+
+            .product-features {
+                font-size: 12px;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+            }
+
+            .product-link {
+                font-size: 13px;
+            }
+
+            .page-header {
+                padding: 90px 16px 50px;
+            }
+
+            .page-header h1 {
+                font-size: 28px;
+            }
+
+            .page-header p {
+                font-size: 14px;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+   ANIMATIONS
+   ═══════════════════════════════════════ */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-up {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .fade-up:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .fade-up:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .fade-up:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .fade-up:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .fade-up:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+
+        .fade-up:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+
+        .fade-up:nth-child(7) {
+            animation-delay: 0.7s;
+        }
+
+        /* ═══ SERVICE GUARANTEE ═══ */
+        .service-guarantee {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-800) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-guarantee-inner {
+            max-width: 1320px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .guarantee-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .guarantee-item i {
+            font-size: 40px;
+            color: var(--orange-400);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .guarantee-item h4 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: var(--white);
+        }
+
+        .guarantee-item p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .guarantee-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ─── MAIN HEADER ─── -->
+    <header class="header-main" id="mainHeader">
+        <!-- ─── TOPBAR ─── -->
+        <div class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-social" id="topbarSocial">
+                    <span data-i18n="topbar.followUs">Follow Us:</span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="topbar-right-info">
+                    <div class="topbar-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span data-i18n="topbar.callUs">Call Us: </span>
+                        <span id="topbarPhoneDisplay" data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</span>
+                    </div>
+                    <div class="lang-switcher" onclick="event.stopPropagation(); this.classList.toggle('active')">
+                        <i class="fas fa-globe"></i>
+                        <div class="lang-options">
+                            <button class="lang-btn active" onclick="switchLanguage('zh')">ZH</button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" onclick="switchLanguage('en')">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── NAV ─── -->
+        <nav>
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="nav.navlogotext">中⼭市鸿杉机械製造有限公司</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html#about" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="products.html" class="active" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="index.html#cases" data-i18n="nav.cases">成功案例</a></li>
+                    <li><a href="index.html#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="index.html#process" data-i18n="nav.process">合作流程</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+                <a href="index.html#contact" class="nav-cta" data-i18n="nav.cta">咨询报价 →</a>
+                <div class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ─── MOBILE MENU ─── -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+        <a href="index.html#about" onclick="toggleMenu()" data-i18n="nav.about">关于我们</a>
+        <a href="products.html" onclick="toggleMenu()" data-i18n="nav.products">产品中心</a>
+        <a href="index.html#cases" onclick="toggleMenu()" data-i18n="nav.cases">成功案例</a>
+        <a href="index.html#advantages" onclick="toggleMenu()" data-i18n="nav.advantages">核心优势</a>
+        <a href="index.html#process" onclick="toggleMenu()" data-i18n="nav.process">合作流程</a>
+        <a href="index.html#contact" onclick="toggleMenu()" data-i18n="nav.contact">联系我们</a>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="page-header-content">
+            <h1 data-i18n="products.pageTitle">产品中心</h1>
+            <p data-i18n="products.pageSub">全系列注塑机产品，满足不同行业和应用需求</p>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="row gy-5 gx-4" id="productsGrid">
+                <!-- 产品卡片将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Guarantee Section -->
+    <section class="service-guarantee">
+        <div class="service-guarantee-inner">
+            <div class="tag orange" style="margin-bottom: 20px;" data-i18n="home.supportTag">服务保障</div>
+            <h2 style="font-family: 'Barlow Condensed', sans-serif; font-size: 36px; margin-bottom: 15px;"
+                data-i18n="home.supportTitle">全方位售后 · 生产无忧
+            </h2>
+            <p style="color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto;" data-i18n="home.supportDesc">
+                我们承诺为每一位客户提供最及时的技术支持与最完善的售后维护服务。
+            </p>
+
+            <div class="guarantee-grid">
+                <div class="guarantee-item">
+                    <i class="fas fa-headset"></i>
+                    <h4 data-i18n="home.supportPoint1">24h 快速响应</h4>
+                    <p data-i18n="home.supportPoint1Desc">专业团队全天候在线，确保第一时间解决生产难题。</p>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h4 data-i18n="home.supportPoint2">专业安装调试</h4>
+                    <p data-i18n="home.supportPoint2Desc">资深工程师上门指导，确保设备以最佳状态投产。</p>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-users-cog"></i>
+                    <h4 data-i18n="home.supportPoint3">深度技术培训</h4>
+                    <p data-i18n="home.supportPoint3Desc">为客户操作人员提供全面培训，提升生产效率。</p>
+                </div>
+                <div class="guarantee-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4 data-i18n="home.supportPoint4">定期巡检维护</h4>
+                    <p data-i18n="home.supportPoint4Desc">主动上门保养，延长设备使用寿命，降低停机风险。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="footer.companyName">鸿杉机械</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <p data-i18n="footer.brandDesc">中山市鸿杉机械制造有限公司，专注于高精度机械制造，以专业工艺和严格品控为客户创造价值。</p>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.quickLinks">快速导航</h5>
+                <ul>
+                    <li><a href="index.html#about" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="index.html#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.categories">产品类别</h5>
+                <ul id="footerProductList">
+                    <!-- 动态加载 -->
+                </ul>
+            </div>
+            <div class="footer-col" id="footerContact">
+                <h5 data-i18n="footer.contactInfo">联系信息</h5>
+                <ul>
+                    <li><a href="#" id="footerAddress" data-i18n="detail.address">广东省中山市 · 鸿杉机械制造基地</a></li>
+                    <li><a href="#" id="footerPhone" data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</a></li>
+                    <li><a href="#" id="footerEmail" data-i18n="detail.contact.email">contact@hongshan.com</a></li>
+                    <li><a href="#" id="footerHours" data-i18n="detail.working_hours">周一至周五 · 08:00 — 18:00</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.copyright">© <span id="current-year">2026</span> 中山市鸿杉机械制造有限公司。保留全部版权。</p>
+            <p>Zhongshan Hongshan Machinery Manufacturing Co., Ltd. — Zhongshan, Guangdong</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script>
+        // 产品数据 - 从CSV文件动态读取
+        let productsData = [];
+        let lastCSVContent = ''; // 用于检测CSV文件是否有变化
+
+        // 解析CSV文件内容 (已弃用手动解析，改为使用Papa.parse)
+        function parseCSVData(results) {
+            return results.data.filter(p => {
+                const series = p['系列'] || p['Series'];
+                return series && series.trim() !== '';
+            }).map(p => ({
+                no: p['No.'] || p['no'] || '',
+                series: (p['系列'] || p['Series'] || '').trim(),
+                image: (p['图片'] || p['Image'] || '').trim(),
+                features: p['特点'] || p['Features'] || '',
+                detailCsv: p['详情'] || p['Details'] || ''
+            }));
+        }
+
+        // 从CSV文件加载产品数据
+        async function loadProductsFromCSV() {
+            return new Promise((resolve, reject) => {
+                const isEnglish = currentLang === 'en';
+                const folder = isEnglish ? 'jiqichanpin/csv-en' : 'jiqichanpin/csv-zh';
+                const file = isEnglish ? 'list-en.csv' : 'list.csv';
+
+                Papa.parse(`${folder}/${file}?t=` + Date.now(), {
+                    download: true,
+                    header: true,
+                    encoding: 'UTF-8',
+                    skipEmptyLines: true,
+                    complete: function (results) {
+                        productsData = parseCSVData(results);
+                        resolve(true);
+                    },
+                    error: function (error) {
+                        console.error('加载产品数据失败:', error);
+                        reject(error);
+                    }
+                });
+            });
+        }
+
+        // 渲染产品列表
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = ''; // 清空现有内容
+
+            productsData.forEach((product, index) => {
+                const productCard = document.createElement('a');
+                productCard.href = `product-detail.html?csv=${product.detailCsv}&series=${encodeURIComponent(product.series)}&no=${product.no || ''}`;
+                productCard.className = 'product-item fade-up';
+
+                // Create image element with fallback
+                const imgContainer = document.createElement('div');
+                imgContainer.className = 'product-img';
+
+                const img = document.createElement('img');
+                img.alt = product.series;
+                img.loading = 'lazy';
+                img.decoding = 'async';
+
+                const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+                const src = product.image || '';
+                const baseName = src.includes('.') ? src.substring(0, src.lastIndexOf('.')) : src;
+                let extIndex = -1;
+
+                img.onerror = function () {
+                    extIndex++;
+                    if (extIndex < extensions.length) {
+                        const nextExt = extensions[extIndex];
+                        if (src.toLowerCase().endsWith('.' + nextExt.toLowerCase())) {
+                            this.onerror();
+                            return;
+                        }
+                        this.src = `jiqichanpin/img/${baseName}.${nextExt}`;
+                    } else {
+                        this.style.opacity = '0';
+                    }
+                };
+                img.src = `jiqichanpin/img/${src}`;
+                imgContainer.appendChild(img);
+
+                const productContent = document.createElement('div');
+                productContent.className = 'product-content';
+                productContent.innerHTML = `
+                    <h3 class="product-title">${product.series}</h3>
+                    <div class="product-features">${product.features}</div>
+                    <span class="product-link" data-i18n="products.viewDetails">了解详情</span>
+                `;
+
+                productCard.appendChild(imgContainer);
+                productCard.appendChild(productContent);
+                grid.appendChild(productCard);
+            });
+        }
+
+        // 定期检查CSV文件是否更新
+        async function checkForUpdates() {
+            try {
+                const isEnglish = currentLang === 'en';
+                const folder = isEnglish ? 'jiqichanpin/csv-en' : 'jiqichanpin/csv-zh';
+                const file = isEnglish ? 'list-en.csv' : 'list.csv';
+
+                const response = await fetch(`${folder}/${file}?t=` + Date.now(), { method: 'HEAD' });
+                const newETag = response.headers.get('ETag') || response.headers.get('Last-Modified');
+
+                if (window.lastETag && window.lastETag !== newETag) {
+                    window.lastETag = newETag;
+                    const hasChanges = await loadProductsFromCSV();
+                    if (hasChanges) {
+                        renderProducts();
+                        renderFooterProducts(productsData);
+
+                        // Apply translations to newly rendered content
+                        if (window.currentTranslations) {
+                            applyTranslations(window.currentTranslations);
+                        }
+                        console.log('产品数据已更新');
+                    }
+                } else if (!window.lastETag) {
+                    window.lastETag = newETag;
+                }
+            } catch (e) { }
+        }
+
+        // ─── Render Footer Product Categories ───
+        function renderFooterProducts(products) {
+            const footerList = document.getElementById('footerProductList');
+            if (!footerList) return;
+
+            footerList.innerHTML = '';
+
+            // Show up to 5 categories
+            const displayProducts = products.slice(0, 5);
+            displayProducts.forEach(product => {
+                const series = product.series;
+                const detailCsv = product.detailCsv || '';
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="product-detail.html?csv=${detailCsv}&series=${encodeURIComponent(series)}&no=${product.no || ''}">${series}</a>`;
+                footerList.appendChild(li);
+            });
+
+            // Add "View More" if there are more products
+            if (products.length > 5) {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="products.html" style="color: var(--orange-400); font-weight: 500;" data-i18n="footer.viewMore">查看更多系列 →</a>`;
+                footerList.appendChild(li);
+            }
+        }
+
+        // ─── Load Contact Content ───
+        async function loadContactContent() {
+            try {
+                const response = await fetch('jsons/lianxi.json');
+                const data = await response.json();
+
+                // Update Topbar Phone
+                const topbarPhoneDisplay = document.getElementById('topbarPhoneDisplay');
+                if (topbarPhoneDisplay) {
+                    topbarPhoneDisplay.textContent = data.phone;
+                }
+
+                // Update Topbar Socials
+                const topbarSocial = document.getElementById('topbarSocial');
+                if (topbarSocial) {
+                    const label = document.createElement('span');
+                    label.setAttribute('data-i18n', 'topbar.followUs');
+                    label.textContent = currentLang === 'en' ? 'Follow Us:' : '关注我们：';
+
+                    const iconMap = {
+                        whatsapp: 'fab fa-whatsapp',
+                        facebook: 'fab fa-facebook-f',
+                        x: 'fab fa-twitter',
+                        youtube: 'fab fa-youtube',
+                        instagram: 'fab fa-instagram',
+                        tiktok: 'fab fa-tiktok',
+                        linkedin: 'fab fa-linkedin-in',
+                        line: 'fab fa-line',
+                        wechat: 'fab fa-weixin',
+                        qq: 'fab fa-qq',
+                        bilibili: 'fas fa-tv',
+                        weibo: 'fab fa-weibo',
+                        douyin: 'fas fa-video',
+                        xiaohongshu: 'fas fa-book',
+                        kuaishou: 'fas fa-play-circle',
+                        telegram: 'fab fa-telegram-plane',
+                        vk: 'fab fa-vk',
+                        threads: 'fas fa-at'
+                    };
+
+                    topbarSocial.innerHTML = '';
+                    topbarSocial.appendChild(label);
+
+                    for (const [key, url] of Object.entries(data.socials)) {
+                        if (url && iconMap[key]) {
+                            const iconLink = document.createElement('a');
+                            iconLink.href = url;
+                            iconLink.target = '_blank';
+                            iconLink.innerHTML = `<i class="${iconMap[key]}"></i>`;
+                            topbarSocial.appendChild(iconLink);
+                        }
+                    }
+                }
+
+                // Update Footer Contact
+                const footerPhone = document.getElementById('footerPhone');
+                const footerEmail = document.getElementById('footerEmail');
+
+                if (footerPhone) {
+                    footerPhone.textContent = data.phone;
+                    footerPhone.href = `tel:${data.phone.replace(/[^0-9+]/g, '')}`;
+                }
+                if (footerEmail) {
+                    footerEmail.textContent = data.email;
+                    footerEmail.href = `mailto:${data.email}`;
+                }
+
+            } catch (error) {
+                console.error('Error loading contact content:', error);
+            }
+        }
+
+        // ─── Update Dynamic Stats ───
+        function updateDynamicStats() {
+            const currentYear = new Date().getFullYear();
+            const yearDisplay = document.getElementById('current-year');
+            if (yearDisplay) yearDisplay.textContent = currentYear;
+        }
+
+        // ─── Topbar Scroll Effect ───
+        const topbar = document.querySelector('.topbar');
+        const nav = document.querySelector('nav');
+
+        window.addEventListener('scroll', () => {
+            if (window.innerWidth > 991) {
+                if (window.scrollY > 20) {
+                    topbar.classList.add('hidden');
+                    nav.classList.add('top-zero');
+                } else {
+                    topbar.classList.remove('hidden');
+                    nav.classList.remove('top-zero');
+                }
+            }
+        });
+
+        // ─── Mobile menu ───
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        // ─── Multi-language Support ───
+        // Detect browser language on first visit, default to 'zh' if not English
+        function getDefaultLang() {
+            const browserLang = navigator.language || navigator.userLanguage;
+            return browserLang.startsWith('en') ? 'en' : 'zh';
+        }
+        let currentLang = localStorage.getItem('lang') || getDefaultLang();
+
+        async function loadLanguage(lang) {
+            try {
+                const response = await fetch(`jsons/${lang}.json`);
+                const translations = await response.json();
+                window.currentTranslations = translations; // Store globally for re-use
+                applyTranslations(translations);
+                updateLangSwitcherUI(lang);
+                currentLang = lang;
+                localStorage.setItem('lang', lang);
+
+                // Reload products with new language
+                await loadProductsFromCSV();
+                renderProducts();
+                renderFooterProducts(productsData);
+
+                // Re-apply translations after dynamic content is rendered
+                applyTranslations(translations);
+
+                if (typeof loadContactContent === 'function') loadContactContent();
+
+                document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+            } catch (error) {
+                console.error('Error loading language file:', error);
+            }
+        }
+
+        function applyTranslations(data, prefix = '') {
+            for (const key in data) {
+                const value = data[key];
+                const fullKey = prefix ? `${prefix}.${key}` : key;
+                if (typeof value === 'object' && !Array.isArray(value)) {
+                    applyTranslations(value, fullKey);
+                } else {
+                    const elements = document.querySelectorAll(`[data-i18n="${fullKey}"]`);
+                    elements.forEach(el => {
+                        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                            el.placeholder = value;
+                        } else {
+                            el.innerHTML = value;
+                        }
+                    });
+                }
+            }
+        }
+
+        function updateLangSwitcherUI(lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('onclick').includes(`'${lang}'`)) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        function switchLanguage(lang) {
+            if (lang === currentLang) return;
+            loadLanguage(lang);
+            // 关闭切换器
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        }
+
+        // Global click listener to close lang switcher
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        });
+
+        // ─── Dynamic Anchor Scroll with Header Offset ───
+        function getHeaderOffset() {
+            const topbar = document.querySelector('.topbar');
+            const nav = document.querySelector('nav');
+            const topbarHeight = topbar && !topbar.classList.contains('hidden') ? topbar.offsetHeight : 0;
+            const navHeight = nav ? nav.offsetHeight : 72;
+            return topbarHeight + navHeight + 20;
+        }
+
+        function scrollToAnchor(hash) {
+            const target = document.querySelector(hash);
+            if (target) {
+                const offset = getHeaderOffset();
+                const targetPosition = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+            }
+        }
+
+        // Handle anchor links on page
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const hash = link.getAttribute('href');
+                if (hash && hash !== '#') {
+                    e.preventDefault();
+                    scrollToAnchor(hash);
+                    history.pushState(null, null, hash);
+                }
+            });
+        });
+
+        // Handle anchor from URL on page load
+        if (window.location.hash) {
+            setTimeout(() => scrollToAnchor(window.location.hash), 100);
+        }
+
+        // 页面加载时初始化
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadLanguage(currentLang);
+            loadContactContent();
+            updateDynamicStats();
+
+            // 每5秒检查一次CSV文件是否有更新
+            setInterval(checkForUpdates, 5000);
+        });
+    </script>
+
+</body>
+
+</html>

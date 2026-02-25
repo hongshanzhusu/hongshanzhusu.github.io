@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品详情 — 鸿杉机械</title>
+    <meta name="keywords" content="鸿杉机械, 注塑机, 产品详情, 技术参数, 规格表, Hongshan Machinery, Product Details">
+    <meta name="description" content="鸿杉机械注塑机产品详细信息，包括技术参数、功能特点和应用案例。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="fenxiang.webp">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hongshan-machinery.pages.dev/product-detail.html">
+    <meta property="og:title" content="产品详情 — 鸿杉机械">
+    <meta property="og:description" content="鸿杉机械注塑机产品详细信息，包括技术参数、功能特点和应用案例。">
+    <meta property="og:image" content="fenxiang.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="产品详情 — 鸿杉机械">
+    <meta property="twitter:description" content="鸿杉机械注塑机产品详细信息，包括技术参数、功能特点和应用案例。">
+    <meta property="twitter:image" content="fenxiang.webp">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* ═══════════════════════════════════════
+   ROOT VARIABLES
+   ═══════════════════════════════════════ */
+        :root {
+            --blue-950: #051528;
+            --blue-900: #0a2847;
+            --blue-800: #0d3361;
+            --blue-700: #104a8a;
+            --blue-600: #1565c0;
+            --blue-500: #1e88e5;
+            --blue-100: #e3f2fd;
+            --blue-50: #f0f7ff;
+            --orange-600: #e65100;
+            --orange-500: #f4511e;
+            --orange-400: #ff7043;
+            --orange-300: #ff8a65;
+            --orange-100: #fff3e0;
+            --green-700: #2e7d32;
+            --green-600: #388e3c;
+            --green-500: #43a047;
+            --green-100: #e8f5e9;
+            --white: #ffffff;
+            --grey-50: #fafafa;
+            --grey-100: #f5f5f5;
+            --grey-200: #eeeeee;
+            --grey-300: #e0e0e0;
+            --grey-600: #757575;
+            --grey-700: #616161;
+            --grey-800: #424242;
+            --grey-900: #212121;
+        }
+
+        /* ═══════════════════════════════════════
+   RESET & BASE
+   ═══════════════════════════════════════ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--white);
+            color: var(--grey-900);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+        /* ─── TOPBAR STYLES ─── */
+        .topbar {
+            height: 42px;
+            background: linear-gradient(108deg, var(--blue-900) 66%, var(--orange-500) 66.2%);
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 110;
+            display: flex;
+            align-items: center;
+            transition: transform 0.4s ease, opacity 0.4s ease;
+        }
+
+        .topbar.hidden {
+            transform: translateY(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .topbar-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .topbar-social {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 13px;
+        }
+
+        .topbar-social a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s, transform 0.2s;
+            font-size: 14px;
+        }
+
+        .topbar-social a:hover {
+            color: var(--white);
+            transform: translateY(-1px);
+        }
+
+        /* ─── LANGUAGE SWITCHER ─── */
+        .lang-switcher {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            padding: 4px 8px;
+            border-radius: 20px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.05);
+            margin-left: 15px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .lang-switcher:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .lang-switcher i.fa-globe {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s;
+        }
+
+        .lang-switcher.active i.fa-globe {
+            transform: rotate(20deg);
+            color: var(--orange-400);
+        }
+
+        .lang-options {
+            display: flex;
+            align-items: center;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            white-space: nowrap;
+        }
+
+        .lang-switcher.active .lang-options {
+            max-width: 150px;
+            opacity: 1;
+            margin-left: 10px;
+        }
+
+        .lang-btn {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            transition: all 0.3s;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 2px 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-btn:hover {
+            color: var(--white);
+        }
+
+        .lang-btn.active {
+            color: var(--orange-400);
+            pointer-events: none;
+        }
+
+        .lang-divider {
+            color: rgba(255, 255, 255, 0.2);
+            font-size: 10px;
+            margin: 0 2px;
+        }
+
+        .topbar-right-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .topbar-right-info i {
+            color: var(--white);
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            height: 72px;
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(10, 40, 71, 0.1);
+            transform: translateY(42px);
+            transition: transform 0.4s ease, box-shadow 0.3s;
+        }
+
+        nav.top-zero {
+            transform: translateY(0);
+        }
+
+        @media (max-width: 991px) {
+            .topbar {
+                display: none;
+            }
+
+            nav {
+                transform: none !important;
+            }
+        }
+
+        .nav-inner {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo-block {
+            width: 38px;
+            height: 38px;
+            background: var(--blue-900);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-logo-block::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--orange-500);
+        }
+
+        .nav-logo-block span {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .nav-logo-text {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--blue-900);
+            letter-spacing: 1px;
+        }
+
+        .footer-brand .nav-logo-text {
+            color: var(--white);
+        }
+
+
+        .nav-logo-sub {
+            font-size: 10px;
+            color: var(--grey-600);
+            letter-spacing: 0.5px;
+            display: block;
+            margin-top: -2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            display: block;
+            padding: 8px 16px;
+            text-decoration: none;
+            color: var(--grey-800);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            transition: background 0.25s, color 0.25s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            background: var(--blue-50);
+            color: var(--blue-700);
+        }
+
+        .nav-links a.active {
+            background: var(--blue-900);
+            color: var(--white);
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 24px;
+            background: var(--orange-500);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.25s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .nav-cta:hover {
+            background: var(--orange-600);
+            transform: translateY(-1px);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        .nav-toggle span {
+            width: 22px;
+            height: 2px;
+            background: var(--blue-900);
+            border-radius: 1px;
+            transition: 0.3s;
+        }
+
+        /* ─── MOBILE MENU ─── */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: var(--blue-900);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.35s;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            pointer-events: all;
+            transform: none;
+        }
+
+        .mobile-menu a {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 26px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.25s;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .mobile-menu a:hover {
+            color: var(--orange-400);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 20px;
+            right: 28px;
+            font-size: 28px;
+            color: var(--orange-400);
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-family: inherit;
+        }
+
+        /* ═══════════════════════════════════════
+   BREADCRUMB
+   ═══════════════════════════════════════ */
+        .breadcrumb {
+            margin-top: 114px;
+            padding: 20px 40px;
+            background: var(--grey-50);
+            border-bottom: 1px solid var(--grey-200);
+        }
+
+        .breadcrumb-inner {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--blue-600);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .breadcrumb a:hover {
+            color: var(--orange-500);
+        }
+
+        .breadcrumb span {
+            color: var(--grey-600);
+        }
+
+        /* ═══════════════════════════════════════
+   PRODUCT DETAIL SECTION
+   ═══════════════════════════════════════ */
+        .product-detail {
+            padding: 60px 40px;
+            background: var(--white);
+        }
+
+        .detail-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        /* 产品图片 */
+        .detail-image-section {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .detail-main-image {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .detail-main-image:hover {
+            transform: scale(1.02);
+        }
+
+        .detail-main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: var(--white);
+        }
+
+        /* Lightbox 大图查看 */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            cursor: zoom-out;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 40px;
+            color: var(--white);
+            cursor: pointer;
+            transition: color 0.2s;
+            z-index: 1001;
+        }
+
+        .lightbox-close:hover {
+            color: var(--orange-400);
+        }
+
+        .detail-main-image::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,255,255,0.2)"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            pointer-events: none;
+        }
+
+        /* 产品信息 */
+        .detail-info-section h1 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--blue-900);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .detail-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-400) 100%);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 20px;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .detail-description {
+            font-size: 16px;
+            color: var(--grey-700);
+            line-height: 1.8;
+            margin-bottom: 32px;
+            padding: 20px;
+            background: var(--grey-50);
+            border-left: 4px solid var(--blue-600);
+            border-radius: 4px;
+        }
+
+        /* 特点列表 */
+        .features-section {
+            margin-top: 40px;
+        }
+
+        .features-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid var(--orange-500);
+            display: inline-block;
+        }
+
+        .features-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 16px;
+            padding: 16px;
+            background: var(--white);
+            border: 1px solid var(--grey-200);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            border-color: var(--blue-500);
+            box-shadow: 0 4px 12px rgba(21, 101, 192, 0.1);
+            transform: translateX(8px);
+        }
+
+        .feature-number {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--blue-600) 0%, var(--blue-500) 100%);
+            color: var(--white);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 14px;
+        }
+
+        .feature-text {
+            flex: 1;
+            color: var(--grey-800);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* CTA 按钮 */
+        .cta-section {
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid var(--grey-200);
+            display: flex;
+            gap: 16px;
+        }
+
+        .cta-button {
+            flex: 1;
+            padding: 16px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .cta-primary {
+            background: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-400) 100%);
+            color: var(--white);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(244, 81, 30, 0.3);
+        }
+
+        .cta-secondary {
+            background: var(--white);
+            color: var(--blue-900);
+            border: 2px solid var(--blue-900);
+        }
+
+        .cta-secondary:hover {
+            background: var(--blue-900);
+            color: var(--white);
+        }
+
+        /* 相关产品 */
+        .related-products {
+            padding: 60px 40px;
+            background: var(--grey-50);
+        }
+
+        .related-title {
+            font-size: 32px;
+            font-weight: 900;
+            font-family: 'Barlow Condensed', sans-serif;
+            color: var(--blue-900);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .related-grid {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .related-item {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .related-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .related-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--blue-800) 0%, var(--blue-600) 100%);
+            position: relative;
+        }
+
+        .related-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: var(--white);
+        }
+
+        .related-content {
+            padding: 20px;
+        }
+
+        .related-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin-bottom: 8px;
+        }
+
+        .related-desc {
+            font-size: 13px;
+            color: var(--grey-600);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+        footer {
+            background: var(--blue-900);
+            color: rgba(255, 255, 255, 0.9);
+            padding: 80px 40px 0;
+            position: relative;
+        }
+
+        .footer-grid {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.8;
+        }
+
+        .footer-col h5 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h5::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--orange-500);
+        }
+
+        .footer-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-col ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s, padding-left 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--orange-400);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            max-width: 1320px;
+            margin: 0 auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 30px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+        @media (max-width: 768px) {
+            nav {
+                padding: 0 24px;
+            }
+
+            .breadcrumb {
+                margin-top: 72px;
+            }
+
+            .nav-cta,
+            .nav-links {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .detail-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .detail-image-section {
+                position: static;
+            }
+
+            .related-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .detail-info-section h1 {
+                font-size: 32px;
+            }
+
+            .cta-section {
+                flex-direction: column;
+            }
+
+            .related-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+   LOADING STATE
+   ═══════════════════════════════════════ */
+        .loading {
+            text-align: center;
+            padding: 100px 40px;
+            font-size: 18px;
+            color: var(--grey-600);
+        }
+
+        /* ═══════════════════════════════════════
+   SPECS TABLE
+   ═══════════════════════════════════════ */
+        .specs-section {
+            padding: 60px 40px;
+            background: var(--white);
+        }
+
+        .specs-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .specs-title {
+            font-size: 32px;
+            font-weight: 900;
+            font-family: 'Barlow Condensed', sans-serif;
+            color: var(--blue-900);
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .specs-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--orange-500) 0%, var(--blue-500) 100%);
+            border-radius: 2px;
+        }
+
+        .specs-table-wrapper {
+            overflow-x: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+            background: var(--white);
+        }
+
+        .specs-table th,
+        .specs-table td {
+            padding: 14px 16px;
+            text-align: center;
+            border: 1px solid var(--grey-200);
+            font-size: 14px;
+        }
+
+        .specs-table thead th {
+            background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+            color: var(--white);
+            font-weight: 600;
+            white-space: nowrap;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .specs-table tbody tr:nth-child(even) {
+            background: var(--grey-50);
+        }
+
+        .specs-table tbody tr:hover {
+            background: var(--blue-50);
+        }
+
+        .specs-table .category-cell {
+            background: linear-gradient(135deg, var(--blue-100) 0%, var(--blue-50) 100%);
+            font-weight: 600;
+            color: var(--blue-900);
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .specs-table .param-cell {
+            text-align: left;
+            font-weight: 500;
+            color: var(--grey-800);
+            white-space: nowrap;
+        }
+
+        .specs-table .unit-cell {
+            color: var(--grey-600);
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .specs-table .value-cell {
+            color: var(--grey-900);
+            font-weight: 500;
+        }
+
+        .specs-loading {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--grey-600);
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+
+            .specs-table th,
+            .specs-table td {
+                padding: 10px 12px;
+                font-size: 13px;
+            }
+        }
+
+        /* ═══ FAQ SECTION ═══ */
+        .faq-section {
+            padding: 60px 40px;
+            background: var(--grey-50);
+        }
+
+        .faq-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: 8px;
+            border: 1px solid var(--grey-200);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            color: var(--blue-900);
+        }
+
+        .faq-question i {
+            color: var(--orange-500);
+            transition: transform 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 20px 25px;
+            color: var(--grey-700);
+            border-top: 1px solid var(--grey-100);
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ─── MAIN HEADER ─── -->
+    <header class="header-main" id="mainHeader">
+        <!-- ─── TOPBAR ─── -->
+        <div class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-social" id="topbarSocial">
+                    <span data-i18n="topbar.followUs">Follow Us:</span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="topbar-right-info">
+                    <div class="topbar-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span data-i18n="topbar.callUs">Call Us: </span>
+                        <span id="topbarPhoneDisplay" data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</span>
+                    </div>
+                    <div class="lang-switcher" onclick="event.stopPropagation(); this.classList.toggle('active')">
+                        <i class="fas fa-globe"></i>
+                        <div class="lang-options">
+                            <button class="lang-btn active" onclick="switchLanguage('zh')">ZH</button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" onclick="switchLanguage('en')">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ─── NAV ─── -->
+        <nav>
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="nav.navlogotext">中⼭市鸿杉机械製造有限公司</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html#about" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="index.html#cases" data-i18n="nav.cases">成功案例</a></li>
+                    <li><a href="index.html#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="index.html#process" data-i18n="nav.process">合作流程</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+                <a href="index.html#contact" class="nav-cta" data-i18n="nav.cta">咨询报价 →</a>
+                <div class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ─── MOBILE MENU ─── -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+        <a href="index.html#about" onclick="toggleMenu()" data-i18n="nav.about">关于我们</a>
+        <a href="products.html" onclick="toggleMenu()" data-i18n="nav.products">产品中心</a>
+        <a href="index.html#cases" onclick="toggleMenu()" data-i18n="nav.cases">成功案例</a>
+        <a href="index.html#advantages" onclick="toggleMenu()" data-i18n="nav.advantages">核心优势</a>
+        <a href="index.html#process" onclick="toggleMenu()" data-i18n="nav.process">合作流程</a>
+        <a href="index.html#contact" onclick="toggleMenu()" data-i18n="nav.contact">联系我们</a>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner">
+            <a href="index.html" data-i18n="nav.home">首页</a>
+            <span>›</span>
+            <a href="products.html" data-i18n="nav.products">产品中心</a>
+            <span>›</span>
+            <span id="breadcrumbSeries" data-i18n="detail.breadcrumbDefault">产品详情</span>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="detail-container">
+            <div class="detail-grid" id="detailContent">
+                <!-- 内容将通过JavaScript加载 -->
+                <div class="loading" data-i18n="detail.loading">正在加载产品信息...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Specs Table -->
+    <section class="specs-section">
+        <div class="specs-container">
+            <h2 class="specs-title" data-i18n="detail.specs">产品规格参数</h2>
+            <div id="specsTableContent">
+                <div class="specs-loading">正在加载规格参数...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <h2 class="related-title" data-i18n="detail.related">相关产品推荐</h2>
+        <div class="related-grid" id="relatedProducts">
+            <!-- 将通过JavaScript加载 -->
+        </div>
+    </section>
+
+    <!-- Lightbox 大图查看 -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightboxImg" src="" alt="大图">
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <h2 class="specs-title" data-i18n="home.faqTag">常见问题解答</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="home.faq1Q">多段注射立式注塑机的注射过程是否稳定？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <span data-i18n="home.faq1A">是的，我们的设备采用分段控制技术，注射过程分段进行，确保成型均匀，稳定性高。</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="home.faq2Q">均匀成型注射机适用于哪些行业？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <span data-i18n="home.faq2A">适用于汽车、家电、日用品等行业，能够满足各种复杂产品的生产需求。</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="home.faq3Q">售后服务是否及时？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <span data-i18n="home.faq3A">是的，我们拥有专业的售后团队，能够及时响应客户需求，解决各种售后问题，确保生产不间断。</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-block"><span>H</span></div>
+                    <div>
+                        <div class="nav-logo-text" data-i18n="footer.companyName">鸿杉机械</div>
+                        <span class="nav-logo-sub">HONGSHAN MACHINERY</span>
+                    </div>
+                </a>
+                <p data-i18n="footer.brandDesc">中山市鸿杉机械制造有限公司，专注于高精度机械制造，以专业工艺和严格品控为客户创造价值。</p>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.quickLinks">快速导航</h5>
+                <ul>
+                    <li><a href="index.html#about" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav.products">产品中心</a></li>
+                    <li><a href="index.html#advantages" data-i18n="nav.advantages">核心优势</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer.categories">产品类别</h5>
+                <ul id="footerProductList">
+                    <!-- 动态加载 -->
+                </ul>
+            </div>
+            <div class="footer-col" id="footerContact">
+                <h5 data-i18n="footer.contactInfo">联系信息</h5>
+                <ul>
+                    <li><a href="#" id="footerAddress" data-i18n="detail.address">广东省中山市 · 鸿杉机械制造基地</a></li>
+                    <li><a href="#" id="footerPhone" data-i18n="detail.contact.phone">+86 0760 — XXXX XXXX</a></li>
+                    <li><a href="#" id="footerEmail" data-i18n="detail.contact.email">contact@hongshan.com</a></li>
+                    <li><a href="#" id="footerHours" data-i18n="detail.working_hours">周一至周五 · 08:00 — 18:00</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.copyright">© <span id="current-year">2026</span> 中山市鸿杉机械制造有限公司。保留全部版权。</p>
+            <p>Zhongshan Hongshan Machinery Manufacturing Co., Ltd. — Zhongshan, Guangdong</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script>
+        // 产品数据 - 从CSV文件动态读取
+        let productsData = [];
+        let lastCSVContent = ''; // 用于检测CSV文件是否有变化
+
+        // 解析CSV文件内容 (已弃用手动解析，改为使用Papa.parse)
+        function parseCSVData(results) {
+            return results.data.filter(p => {
+                const series = p['系列'] || p['Series'];
+                return series && series.trim() !== '';
+            }).map(p => ({
+                no: p['No.'] || p['no'] || '',
+                series: (p['系列'] || p['Series'] || '').trim(),
+                image: (p['图片'] || p['Image'] || '').trim(),
+                features: p['特点'] || p['Features'] || '',
+                detailCsv: p['详情'] || p['Details'] || ''
+            }));
+        }
+
+        // 从CSV文件加载产品数据
+        async function loadProductsFromCSV() {
+            return new Promise((resolve, reject) => {
+                const isEnglish = currentLang === 'en';
+                const folder = isEnglish ? 'jiqichanpin/csv-en' : 'jiqichanpin/csv-zh';
+                const file = isEnglish ? 'list-en.csv' : 'list.csv';
+
+                Papa.parse(`${folder}/${file}?t=` + Date.now(), {
+                    download: true,
+                    header: true,
+                    encoding: 'UTF-8',
+                    skipEmptyLines: true,
+                    complete: function (results) {
+                        productsData = parseCSVData(results);
+                        renderFooterProducts(productsData);
+
+                        // Trigger translation update for dynamic content
+                        if (typeof window.currentTranslations === 'object' && window.currentTranslations) {
+                            applyTranslations(window.currentTranslations);
+                        }
+                        resolve(true);
+                    },
+                    error: function (error) {
+                        console.error('加载产品数据失败:', error);
+                        reject(error);
+                    }
+                });
+            });
+        }
+
+        // 从URL参数获取产品系列
+        function getProductFromURL() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('no');
+            const series = urlParams.get('series');
+
+            if (productId) {
+                const product = productsData.find(p => String(p.no) === productId);
+                if (product) return product;
+            }
+
+            if (!series) return null;
+            const trimmedSeries = series.trim();
+            return productsData.find(p => p.series === trimmedSeries);
+        }
+
+        // 解析特点文本为列表
+        function parseFeaturesText(text) {
+            // 按数字+顿号或数字+、分割
+            const lines = text.split(/\n/).filter(line => line.trim());
+            const features = [];
+
+            lines.forEach(line => {
+                // 如果行以"数字、"或"数字 ."或"字母."开始，则是特点项
+                const match = line.match(/^([0-9]+|[A-Z])\s*[\.、]\s*(.+)/i);
+                if (match) {
+                    features.push(match[2].trim());
+                } else if (!line.includes('特 點') && !line.includes('特點') &&
+                    !line.toLowerCase().includes('features') &&
+                    !line.toLowerCase().includes('characteristics') &&
+                    line.trim().length > 5) {
+                    // 如果不是标题行且内容不为空，可能是续行
+                    if (features.length > 0) {
+                        features[features.length - 1] += ' ' + line.trim();
+                    }
+                }
+            });
+
+            return features;
+        }
+
+        // 渲染产品详情
+        function renderProductDetail() {
+            const product = getProductFromURL();
+
+            if (!product) {
+                document.getElementById('detailContent').innerHTML = `
+      <div class="loading">未找到该产品信息</div>
+    `;
+                return;
+            }
+
+            // 更新面包屑
+            document.getElementById('breadcrumbSeries').textContent = product.series;
+
+            // 解析特点
+            const features = parseFeaturesText(product.features);
+
+            // 渲染详情
+            const detailContent = document.getElementById('detailContent');
+            detailContent.innerHTML = '';
+
+            // Image section with fallback
+            const imageSection = document.createElement('div');
+            imageSection.className = 'detail-image-section';
+
+            const mainImgContainer = document.createElement('div');
+            mainImgContainer.className = 'detail-main-image';
+
+            const img = document.createElement('img');
+            img.alt = product.series;
+
+            const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+            const src = product.image || '';
+            const baseName = src.includes('.') ? src.substring(0, src.lastIndexOf('.')) : src;
+            let extIndex = -1;
+
+            img.onerror = function () {
+                extIndex++;
+                if (extIndex < extensions.length) {
+                    const nextExt = extensions[extIndex];
+                    if (src.toLowerCase().endsWith('.' + nextExt.toLowerCase())) {
+                        this.onerror();
+                        return;
+                    }
+                    this.src = `jiqichanpin/img/${baseName}.${nextExt}`;
+                } else {
+                    this.style.opacity = '0';
+                }
+            };
+            img.src = `jiqichanpin/img/${src}`;
+            img.onclick = () => openLightbox(img.src);
+
+            mainImgContainer.appendChild(img);
+            imageSection.appendChild(mainImgContainer);
+
+            // Info section
+            const infoSection = document.createElement('div');
+            infoSection.className = 'detail-info-section';
+            infoSection.innerHTML = `
+              <span class="detail-badge" data-i18n="detail.badge">注塑机系列</span>
+              <h1>${product.series}</h1>
+              
+              <div class="detail-description">
+                ${product.features.split('\n')[0]}
+              </div>
+              
+              <div class="features-section">
+                <h3 class="features-title" data-i18n="detail.featuresTitle">产品特点</h3>
+                <ul class="features-list">
+                  ${features.map((feature, index) => `
+                    <li class="feature-item">
+                      <div class="feature-number">${index + 1}</div>
+                      <div class="feature-text">${feature}</div>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+              
+              <div class="cta-section">
+                <a href="index.html#contact" class="cta-button cta-primary" data-i18n="detail.btnConsult">立即咨询</a>
+                <a href="products.html" class="cta-button cta-secondary" data-i18n="detail.btnBack">返回产品列表</a>
+              </div>
+            `;
+
+            detailContent.appendChild(imageSection);
+            detailContent.appendChild(infoSection);
+
+            // 渲染相关产品
+            renderRelatedProducts(product);
+        }
+
+        // 渲染相关产品
+        function renderRelatedProducts(currentProduct) {
+            const grid = document.getElementById('relatedProducts');
+            grid.innerHTML = '';
+
+            const relatedProducts = productsData
+                .filter(p => p.series !== currentProduct.series)
+                .slice(0, 3);
+
+            relatedProducts.forEach(product => {
+                const productCard = document.createElement('a');
+                productCard.href = `product-detail.html?csv=${product.detailCsv}&series=${encodeURIComponent(product.series)}&no=${product.no || ''}`;
+                productCard.className = 'related-item';
+
+                const imgContainer = document.createElement('div');
+                imgContainer.className = 'related-image';
+
+                const img = document.createElement('img');
+                img.alt = product.series;
+
+                const extensions = ['webp', 'png', 'jpg', 'jpeg', 'svg', 'avif', 'gif', 'JPEG'];
+                const src = product.image || '';
+                const baseName = src.includes('.') ? src.substring(0, src.lastIndexOf('.')) : src;
+                let extIndex = -1;
+
+                img.onerror = function () {
+                    extIndex++;
+                    if (extIndex < extensions.length) {
+                        const nextExt = extensions[extIndex];
+                        if (src.toLowerCase().endsWith('.' + nextExt.toLowerCase())) {
+                            this.onerror();
+                            return;
+                        }
+                        this.src = `jiqichanpin/img/${baseName}.${nextExt}`;
+                    } else {
+                        this.style.opacity = '0';
+                    }
+                };
+                img.src = `jiqichanpin/img/${src}`;
+                imgContainer.appendChild(img);
+
+                const content = document.createElement('div');
+                content.className = 'related-content';
+                content.innerHTML = `
+                    <h3 class="related-name">${product.series}</h3>
+                    <p class="related-desc">${product.features.split('\n')[0].substring(0, 60)}...</p>
+                `;
+
+                productCard.appendChild(imgContainer);
+                productCard.appendChild(content);
+                grid.appendChild(productCard);
+            });
+        }
+
+        // 当前加载的详情CSV内容（用于检测变化）
+        let currentDetailCsv = '';
+        let lastDetailCSVContent = '';
+
+        // 从URL获取详情CSV文件名
+        function getDetailCsvFromURL() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const csv = urlParams.get('csv');
+            return csv ? csv.trim() : '';
+        }
+
+        // 加载详情CSV文件
+        async function loadDetailCSV(specifiedCsv) {
+            const csvFile = specifiedCsv || getDetailCsvFromURL();
+            if (!csvFile) {
+                document.getElementById('specsTableContent').innerHTML = '<div class="specs-loading">暂无规格参数</div>';
+                return false;
+            }
+
+            return new Promise((resolve, reject) => {
+                // Determine folder based on filename or language
+                let folder = 'jiqichanpin/csv-zh';
+                if (csvFile.includes('-en.csv') || csvFile.includes('list-en') || (currentLang === 'en' && !csvFile.includes('/'))) {
+                    folder = 'jiqichanpin/csv-en';
+                }
+                const fetchUrl = `${folder}/${csvFile}`;
+
+                Papa.parse(`${fetchUrl}?t=` + Date.now(), {
+                    download: true,
+                    header: false,
+                    encoding: 'UTF-8',
+                    skipEmptyLines: true,
+                    complete: function (results) {
+                        const rows = results.data;
+                        if (rows.length < 2) {
+                            document.getElementById('specsTableContent').innerHTML = '<div class="specs-loading">暂无规格参数</div>';
+                            resolve(false);
+                            return;
+                        }
+
+                        currentDetailCsv = csvFile;
+                        renderSpecsTable(rows);
+                        resolve(true);
+                    },
+                    error: function (error) {
+                        console.error('加载规格参数失败:', error);
+                        document.getElementById('specsTableContent').innerHTML = '<div class="specs-loading">暂无规格参数</div>';
+                        reject(error);
+                    }
+                });
+            });
+        }
+
+        // 解析详情数据并渲染表格
+        function renderSpecsTable(rows) {
+            // 解析表头（第一行）和第二行（包含子列规格）
+            const headerCells = rows[0];
+            const firstDataCells = rows[1];
+
+            // 从第6列开始是数值列（0:系列, 1:图片, 2:特点, 3:型号/分类, 4:参数, 5:单位, 6+:数值）
+            const valueStartIndex = 6;
+
+            // 解析型号分组结构
+            const modelGroups = [];
+            let currentModel = null;
+            let currentStartIdx = valueStartIndex;
+
+            for (let i = valueStartIndex; i < headerCells.length; i++) {
+                const cell = headerCells[i] ? headerCells[i].trim() : '';
+                if (cell) {
+                    if (currentModel) {
+                        modelGroups.push({
+                            name: currentModel,
+                            startIdx: currentStartIdx,
+                            endIdx: i - 1,
+                            colspan: i - currentStartIdx
+                        });
+                    }
+                    currentModel = cell;
+                    currentStartIdx = i;
+                }
+            }
+            if (currentModel) {
+                modelGroups.push({
+                    name: currentModel,
+                    startIdx: currentStartIdx,
+                    endIdx: headerCells.length - 1,
+                    colspan: headerCells.length - currentStartIdx
+                });
+            }
+
+            const t = {
+                category: currentLang === 'zh' ? '分类' : 'Category',
+                param: currentLang === 'zh' ? '参数' : 'Parameter',
+                unit: currentLang === 'zh' ? '单位' : 'Unit'
+            };
+            let tableHTML = '<div class="specs-table-wrapper"><table class="specs-table">';
+            tableHTML += '<thead>';
+
+            // 第一行：合并单元格表头
+            tableHTML += '<tr>';
+            tableHTML += `<th rowspan="2">${t.category}</th>`;
+            tableHTML += `<th rowspan="2">${t.param}</th>`;
+            tableHTML += `<th rowspan="2">${t.unit}</th>`;
+            modelGroups.forEach(group => {
+                tableHTML += `<th colspan="${group.colspan}" style="border-bottom: 2px solid var(--orange-500);">${group.name}</th>`;
+            });
+            tableHTML += '</tr>';
+
+            // 第二行：子规格名称
+            tableHTML += '<tr>';
+            modelGroups.forEach(group => {
+                for (let i = group.startIdx; i <= group.endIdx; i++) {
+                    const subValue = firstDataCells[i] ? firstDataCells[i].trim() : '-';
+                    tableHTML += `<th style="font-size: 13px; font-weight: 500;">${subValue || '-'}</th>`;
+                }
+            });
+            tableHTML += '</tr></thead><tbody>';
+
+            let currentCategory = '';
+            for (let i = 1; i < rows.length; i++) {
+                const cells = rows[i];
+                if (cells.length < 4) continue;
+
+                const category = cells[3] ? cells[3].trim() : '';
+                const param = cells[4] ? cells[4].trim() : '';
+                const unit = cells[5] ? cells[5].trim() : '';
+
+                if (!param || param === 'Screw Diameter' || param === '螺杆直径' || param === 'Parameter') {
+                    // 如果这一行是子标题行，已经在thead渲染了，这里跳过
+                    if (i === 1) continue;
+                }
+
+                if (!param && !category) continue;
+
+                tableHTML += '<tr>';
+                if (category && category !== currentCategory) {
+                    currentCategory = category;
+                    tableHTML += `<td class="category-cell">${category}</td>`;
+                } else {
+                    tableHTML += '<td class="category-cell"></td>';
+                }
+
+                tableHTML += `<td class="param-cell">${param || '-'}</td>`;
+                tableHTML += `<td class="unit-cell">${unit || '-'}</td>`;
+
+                modelGroups.forEach(group => {
+                    const groupValues = [];
+                    for (let idx = group.startIdx; idx <= group.endIdx; idx++) {
+                        groupValues.push(cells[idx] ? cells[idx].trim() : '');
+                    }
+
+                    const nonEmptyValues = groupValues.filter(v => v);
+                    const firstValue = groupValues[0];
+                    const allSame = nonEmptyValues.length > 0 && nonEmptyValues.every(v => v === nonEmptyValues[0]);
+                    const onlyFirstHasValue = firstValue && groupValues.slice(1).every(v => !v);
+
+                    if ((onlyFirstHasValue || allSame) && group.colspan > 1) {
+                        const displayValue = onlyFirstHasValue ? firstValue : (nonEmptyValues[0] || '-');
+                        tableHTML += `<td class="value-cell" colspan="${group.colspan}" style="text-align: center; font-weight: 600;">${displayValue}</td>`;
+                    } else {
+                        groupValues.forEach(value => {
+                            tableHTML += `<td class="value-cell">${value || '-'}</td>`;
+                        });
+                    }
+                });
+                tableHTML += '</tr>';
+            }
+
+            tableHTML += '</tbody></table></div>';
+
+            document.getElementById('specsTableContent').innerHTML = tableHTML;
+        }
+
+        // 定期检查CSV文件是否更新
+        async function checkForUpdates() {
+            try {
+                // 检查主列表是否有更新
+                const isEnglish = currentLang === 'en';
+                const folder = isEnglish ? 'jiqichanpin/csv-en' : 'jiqichanpin/csv-zh';
+                const file = isEnglish ? 'list-en.csv' : 'list.csv';
+
+                const response = await fetch(`${folder}/${file}?t=` + Date.now(), { method: 'HEAD' });
+                const newETag = response.headers.get('ETag') || response.headers.get('Last-Modified');
+
+                if (window.lastETag && window.lastETag !== newETag) {
+                    window.lastETag = newETag;
+                    const hasProductChanges = await loadProductsFromCSV();
+                    if (hasProductChanges) {
+                        renderProductDetail();
+                        const product = getProductFromURL();
+                        if (product) await loadDetailCSV(product.detailCsv);
+                    }
+                } else if (!window.lastETag) {
+                    window.lastETag = newETag;
+                }
+            } catch (e) { }
+        }
+
+        // ─── Load Contact Content ───
+        async function loadContactContent() {
+            try {
+                const response = await fetch('jsons/lianxi.json');
+                const data = await response.json();
+
+                // Update Topbar Phone
+                const topbarPhoneDisplay = document.getElementById('topbarPhoneDisplay');
+                if (topbarPhoneDisplay) {
+                    topbarPhoneDisplay.textContent = data.phone;
+                }
+
+                // Update Topbar Socials
+                const topbarSocial = document.getElementById('topbarSocial');
+                if (topbarSocial) {
+                    const label = document.createElement('span');
+                    label.setAttribute('data-i18n', 'topbar.followUs');
+                    label.textContent = currentLang === 'en' ? 'Follow Us:' : '关注我们：';
+
+                    const iconMap = {
+                        whatsapp: 'fab fa-whatsapp',
+                        facebook: 'fab fa-facebook-f',
+                        x: 'fab fa-twitter',
+                        youtube: 'fab fa-youtube',
+                        instagram: 'fab fa-instagram',
+                        tiktok: 'fab fa-tiktok',
+                        linkedin: 'fab fa-linkedin-in',
+                        line: 'fab fa-line',
+                        wechat: 'fab fa-weixin',
+                        qq: 'fab fa-qq',
+                        bilibili: 'fas fa-tv',
+                        weibo: 'fab fa-weibo',
+                        douyin: 'fas fa-video',
+                        xiaohongshu: 'fas fa-book',
+                        kuaishou: 'fas fa-play-circle',
+                        telegram: 'fab fa-telegram-plane',
+                        vk: 'fab fa-vk',
+                        threads: 'fas fa-at'
+                    };
+
+                    topbarSocial.innerHTML = '';
+                    topbarSocial.appendChild(label);
+
+                    for (const [key, url] of Object.entries(data.socials)) {
+                        if (url && iconMap[key]) {
+                            const iconLink = document.createElement('a');
+                            iconLink.href = url;
+                            iconLink.target = '_blank';
+                            iconLink.innerHTML = `<i class="${iconMap[key]}"></i>`;
+                            topbarSocial.appendChild(iconLink);
+                        }
+                    }
+                }
+
+                // Update Footer Contact
+                const footerPhone = document.getElementById('footerPhone');
+                const footerEmail = document.getElementById('footerEmail');
+
+                if (footerPhone) {
+                    footerPhone.textContent = data.phone;
+                    footerPhone.href = `tel:${data.phone.replace(/[^0-9+]/g, '')}`;
+                }
+                if (footerEmail) {
+                    footerEmail.textContent = data.email;
+                    footerEmail.href = `mailto:${data.email}`;
+                }
+
+            } catch (error) {
+                console.error('Error loading contact content:', error);
+            }
+        }
+
+        // ─── Update Dynamic Stats ───
+        function updateDynamicStats() {
+            const currentYear = new Date().getFullYear();
+            const yearDisplay = document.getElementById('current-year');
+            if (yearDisplay) yearDisplay.textContent = currentYear;
+        }
+
+        // ─── Topbar Scroll Effect ───
+        const topbar = document.querySelector('.topbar');
+        const nav = document.querySelector('nav');
+
+        window.addEventListener('scroll', () => {
+            if (window.innerWidth > 991) {
+                if (window.scrollY > 20) {
+                    topbar.classList.add('hidden');
+                    nav.classList.add('top-zero');
+                } else {
+                    topbar.classList.remove('hidden');
+                    nav.classList.remove('top-zero');
+                }
+            }
+        });
+
+        // ─── Mobile menu ───
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        // Lightbox 大图查看
+        function openLightbox(imageSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            lightboxImg.src = imageSrc;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden'; // 禁止背景滚动
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = ''; // 恢复滚动
+        }
+
+        // ESC 键关闭 lightbox
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+
+        // ─── Render Footer Product Categories ───
+        function renderFooterProducts(products) {
+            const footerList = document.getElementById('footerProductList');
+            if (!footerList) return;
+
+            footerList.innerHTML = '';
+
+            // Show up to 5 categories
+            const displayProducts = products.slice(0, 5);
+            displayProducts.forEach(product => {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="product-detail.html?csv=${product.detailCsv}&series=${encodeURIComponent(product.series)}&no=${product.no || ''}">${product.series}</a>`;
+                footerList.appendChild(li);
+            });
+
+            // Add "View More" if there are more products
+            if (products.length > 5) {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="products.html" style="color: var(--orange-400); font-weight: 500;" data-i18n="footer.viewMore">查看更多系列 →</a>`;
+                footerList.appendChild(li);
+            }
+        }
+
+        // ─── Multi-language Support ───
+        // Detect browser language on first visit, default to 'zh' if not English
+        function getDefaultLang() {
+            const browserLang = navigator.language || navigator.userLanguage;
+            return browserLang.startsWith('en') ? 'en' : 'zh';
+        }
+        let currentLang = localStorage.getItem('lang') || getDefaultLang();
+
+        async function loadLanguage(lang) {
+            try {
+                const response = await fetch(`jsons/${lang}.json`);
+                const translations = await response.json();
+                window.currentTranslations = translations; // Store globally for re-use
+                applyTranslations(translations);
+                updateLangSwitcherUI(lang);
+                currentLang = lang;
+                localStorage.setItem('lang', lang);
+
+                // Reload sidebar/footer products with new language
+                await loadProductsFromCSV();
+
+                // Re-render main product details with the correct language data
+                const product = getProductFromURL();
+                if (product) {
+                    renderProductDetail();
+                    // Load the correct detail CSV for the current language
+                    await loadDetailCSV(product.detailCsv);
+                }
+
+                // Re-apply translations for the newly rendered detail elements
+                applyTranslations(translations);
+
+                if (typeof loadContactContent === 'function') loadContactContent();
+
+                document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+            } catch (error) {
+                console.error('Error loading language file:', error);
+            }
+        }
+
+        function applyTranslations(data, prefix = '') {
+            for (const key in data) {
+                const value = data[key];
+                const fullKey = prefix ? `${prefix}.${key}` : key;
+                if (typeof value === 'object' && !Array.isArray(value)) {
+                    applyTranslations(value, fullKey);
+                } else {
+                    const elements = document.querySelectorAll(`[data-i18n="${fullKey}"]`);
+                    elements.forEach(el => {
+                        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                            el.placeholder = value;
+                        } else {
+                            el.innerHTML = value;
+                        }
+                    });
+                }
+            }
+        }
+
+        function updateLangSwitcherUI(lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('onclick').includes(`'${lang}'`)) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        function switchLanguage(lang) {
+            if (lang === currentLang) return;
+            loadLanguage(lang);
+            // 关闭切换器
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        }
+
+        // Global click listener to close lang switcher
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.lang-switcher').forEach(el => el.classList.remove('active'));
+        });
+
+        // 页面加载时初始化
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadLanguage(currentLang);
+            loadContactContent();
+            updateDynamicStats();
+
+            // 每5秒检查一次CSV文件是否有更新
+            setInterval(checkForUpdates, 5000);
+
+            // FAQ Accordion
+            document.querySelectorAll('.faq-question').forEach(item => {
+                item.addEventListener('click', () => {
+                    const faqItem = item.parentElement;
+                    faqItem.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

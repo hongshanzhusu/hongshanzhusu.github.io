@@ -1,0 +1,23 @@
+{
+    "tag": "About Us",
+    "title": "Casting Excellence <br><span class=\"orange\"> Leading New Industry Standards </span>",
+    "description": [
+        "Zhongshan Hongshan Machinery Manufacturing Co., Ltd. is located in Zhongshan, Guangdong. We are a dedicated enterprise in the machinery manufacturing field, equipped with advanced facilities and an experienced technical team serving both domestic and international markets.",
+        "With \"Professional, Precise, Reliable\" as our core philosophy, we continuously invest in R&D and equipment upgrades to provide high-standard machinery products and customized services."
+    ],
+    "features": [
+        "International Certification System",
+        "Digital Production Management",
+        "Expert R&D Team Support",
+        "Flexible Customization Solutions"
+    ],
+    "mainProducts": "Machinery, Vertical Injection Molding Machines",
+    "businessScope": "Injection Molding; Plastic Processing Machinery",
+    "experience": {
+        "number": "10+",
+        "label": "Years",
+        "foundingYear": 2017
+    },
+    "video": "qiyejieshao.mp4",
+    "poster": "shipinfengmian.jpg"
+}

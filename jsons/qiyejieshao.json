@@ -1,0 +1,23 @@
+{
+    "tag": "企业简介",
+    "title": " 铸造卓越 <br><span class=\"orange\"> 引领行业新标准 </span>",
+    "description": [
+        "中山市鸿杉机械制造有限公司位于广东省中山市，是一家专注于机械制造领域的企业。拥有完善的生产设施、经验丰富的技术团队，客户基础覆盖国内外。",
+        "我们以\"专业、精准、可靠\"为经营理念，不断投入研发 and 设备升级，为客户提供满足高标准要求的机械产品与定制化服务。"
+    ],
+    "features": [
+        "国际标准认证体系",
+        "全程数字化生产管理",
+        "专业研发团队支持",
+        "灵活定制化服务方案"
+    ],
+    "mainProducts": "机械设备，立式注塑机",
+    "businessScope": "注塑机；塑料加工机械",
+    "experience": {
+        "number": "10+",
+        "label": "年经验",
+        "foundingYear": 2017
+    },
+    "video": "qiyejieshao.mp4",
+    "poster": "shipinfengmian.jpg"
+}
